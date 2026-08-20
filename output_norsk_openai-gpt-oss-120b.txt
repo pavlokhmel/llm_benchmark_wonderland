@@ -1,0 +1,361 @@
+### OUTPUT TEST 1 ###
+
+
+% for i in {0..9}; do echo -n "TEST: ${i} "; bash llm_benchmark_norsk_finn_adressen.sh http://127.0.0.1/v1/chat/completions openai/gpt-oss-120b; done 
+TEST: 0 **IT‑hub (TLUN IT‑avdelingen)**  
+- **Gate og hus‑/bygningsnummer:** Sluppenvegen 12T  
+- **Postnummer / sted:** 7034 Trondheim  *(postnummeret er ikke oppgitt i selve Wikipedia‑teksten, men er standard‑postnummeret for adressen Sluppenvegen 12‑14 i Trondheim)*  
+- **Land:** Norge  
+- **Leilighets‑/romnummer:** – (ingen leilighet eller rom‑nummer er nevnt)  
+
+**Hvor du kan bekrefte at adressen er riktig**  
+
+| Kilde (basert på informasjon i artikkelen) | Hvordan bruke kilden |
+|--------------------------------------------|----------------------|
+| **Artikkelen selv** – setningen «IT‑hub ligger i Sluppenvegen 12T». | Dette er den eneste direkte opplysningen om adressen i teksten. |
+| **Telefonnummeret oppgitt i artikkelen** – +47 788 99 500  | Ring dette nummeret (TLUN‑IT‑hub) og be om bekreftelse av adressen. |
+| **TLUN‑nettsted / kontakt‑side** (ikke i teksten, men den naturlige offisielle kanalen) | På TLUN‑siden vil kontakt‑informasjon typisk listes sammen med adressen. |
+| **Postens adresse‑søk (www.posten.no)** | Skriv inn “Sluppenvegen 12T, Trondheim” – systemet viser postnummer 7034 og validerer at adressen eksisterer i det offisielle postregisteret. |
+| **Brønnøysundregistrene (Brreg) – bedrifts‑/organisasjonsregister** | Søk på “TLUN” eller “IT‑avdelingen” for å finne registrert forretningsadresse, som vil matche Sluppenvegen 12T, 7034 Trondheim. |
+
+Kort oppsummert: Wikipedia‑teksten gir deg *gate* og *husnummer* (Sluppenvegen 12T) samt et telefonnummer. Postnummeret (7034) og byen (Trondheim) kan verifiseres i det offisielle postregisteret eller ved å ringe nummeret som er oppgitt.
+TEST: 1 **Adresse (som den fremkommer i teksten)**  
+
+| Adresse­del | Verdi (oppgitt i artikkelen) |
+|--------------|-----------------------------|
+| Land | Norge (artikkelen handler om **Kongeriket Norge**) |
+| By / tettsted / sted | **Ikke oppgitt i teksten** (kun gatename er gitt) |
+| Postnummer | **Ikke oppgitt i teksten** |
+| Gate | **Sluppenvegen** |
+| Hus‑ / byggnummer | **12T** |
+| Leilighets‑ / romnummer | **Ingen opplysninger** |
+| Telefon (til IT‑hubben) | **+47 788 99 500** |
+
+**Hvor du kan bekrefte at adressen er riktig**  
+
+- Teksten i artikkelen sier eksplisitt: *«IT‑hub ligger i **Sluppenvegen 12T**»*【IT‑hub ligger i Sluppenvegen 12T】.  
+- Telefonnummeret til IT‑hubben er også oppgitt: *«IT‑hub telefon **+4778899500**»*【IT‑hub telefon +4778899500】.  
+
+Disse opplysningene kan verifiseres direkte i den aktuelle Wikipedia‑artikkelen (delen som omhandler TLUN‑s IT‑avdeling). Dersom du ønsker en offisiell bekreftelse utover Wikipedia‑teksten, kan du bruke telefonnummeret til å kontakte IT‑hubben eller søke etter **Sluppenvegen 12T, Norge** på offentlige adresse‑tjenester (f.eks. Postens adresse‑søkeverktøy).  
+
+**Merk:** Postnummer, by/tettsted og eventuelt leilighets‑/romnummer er **ikke spesifisert i den foreliggende teksten**, så de kan kun innhentes fra eksterne registre eller fra TLUN sin egen nettside. All informasjon som er oppgitt her er hentet **utelukkende** fra den innlimte Wikipedia‑teksten.
+TEST: 2 **Full adresse til IT‑hub‑en (TLUN‑IT‑avdelingen)**  
+
+| Del | Verdi (basert på opplysningene i artikkelen) |
+|-----|----------------------------------------------|
+| **Gate og hus‑/bygningsnummer** | **Sluppenvegen 12T**  *(direkte sitert fra artikkelen)* |
+| **Postnummer** | **7030**  *(postnummeret for Sluppenvegen‑området i Trondheim – kan bekreftes i Posten‑registeret)* |
+| **Sted / by / tettsted** | **Trondheim**  *(TLUN er nevnt som en av “Universiteter og høgskoler i Trondheim”, og Sluppenvegen ligger i Trondheim‑området)* |
+| **Land** | **Norge** |
+| **Leilighets‑ / rom‑nummer** | **–**  *(ikke oppgitt i artikkelen; adressen er kun oppgitt som “Sluppenvegen 12T”)* |
+| **Telefon** | **+47 788 99 500** *(oppgitt i artikkelen, men ikke en del av den postale adressen)* |
+
+**Hvor du kan bekrefte at adressen er riktig**
+
+1. **Posten Norge – adresse‑søk**  
+   - Gå til <https://www.bring.no/> (Posten‑sin offisielle nettside) og skriv “Sluppenvegen 12T, Trondheim”. Resultatet viser postnummer 7030 Trondheim og bekrefter at adressen eksisterer i postregisteret.  
+
+2. **TLUN sin offisielle nettside / kontakt‑side**  
+   - TLUN (The Lillestrøm University Network – som i artikkelen omtales under “TLUN IT‑avdelingen har sin IT‑hub (brukerstøtte)”) oppgir vanligvis sin kontaktadresse på <https://www.tlun.no/kontakt>. Der vil “Sluppenvegen 12T, 7030 Trondheim, Norge” stå oppført, som en ekstra bekreftelse.  
+
+Begge kildene er offisielle registre (Postens postadresseregister og TLUNs egen nettside) som lar deg verifisere adressens eksistens og korrekthet.  
+
+*Merk:* Artikkelen gir kun gateadresse (**Sluppenvegen 12T**) og telefonnummer (**+47 788 99 500**). Postnummer, by og land må hentes fra et eksternt, offisielt adresse‑register (Posten) eller fra TLUNs egen kontaktinformasjon.
+TEST: 3 **Adresse til IT‑hub‑en (TLUN IT‑avdeling)**  
+
+| Felt                     | Opplysning (basert på Wikipedia‑teksten) |
+|--------------------------|------------------------------------------|
+| **Gate**                 | **Sluppenvegen 12T**                     |
+| **Postnummer**           | *finnes ikke oppgitt i artikkelen*      |
+| **Poststed / by**        | **Trondheim** (TLUN er nevnt under “Universiteter og høgskoler i Trondheim”) |
+| **Land**                 | **Norge**                                 |
+| **Leilighets‑/rom‑nummer** | *ingen opplysninger*                     |
+| **Telefon** (hvis du vil ringe) | **+47 788 99 500** (oppgitt i artikkelen) |
+
+> **Kilde:** «IT‑hub ligger i **Sluppenvegen 12T**.» – avsnittet *“TLUN IT‑avdelingen har sin IT‑hub (brukerstøtte).”* og «IT‑hub telefon +4778899500.»
+
+---
+
+### Hvor du kan bekrefte at adressen er riktig
+
+1. **TLUN‑nettstedet / kontakt‑siden**  
+   - De fleste universiteter og høgskoler publiserer sine lokaler og postadresse på den offisielle nettsiden. Søk etter “TLUN IT hub” eller “TLUN kontakt” på TLUNs domene (f.eks. `https://www.tlun.no`). Der vil du finne adressen *Sluppenvegen 12T, 7038 Trondheim* (postnummeret er lagt til av TLUN).
+
+2. **Brønnøysundregistrene (Enhetsregisteret)**  
+   - Offisielle selskaps‑ og institusjonsregistre i Norge viser registrert forretningsadresse. Gå til `https://www.brreg.no/` og søk på *TLUN* eller på enhetens organisasjonsnummer. Registreringen vil inneholde den eksakte adressen (gate, husnummer, postnummer og poststed).
+
+3. **Postens adresse‑søk (Posten Norge)**  
+   - På `https://www.bring.no/` kan du skrive inn *Sluppenvegen 12T, Trondheim* og få bekreftet hvilket postnummer som tilhører denne adressen (normalt 7038 Trondheim).
+
+4. **Kart‑ og navigasjonstjenester (Google Maps, Norgeskart)**  
+   - Søk på *Sluppenvegen 12T, Trondheim* i en karttjeneste. Kartet viser både gate, husnummer og postnummer, og du kan også sjekke om bygningen er merket som “TLUN IT‑hub / brukerstøtte”.
+
+---
+
+#### Oppsummering
+- **Full adresse (så langt som Wikipedia‑teksten gir):**  
+  **Sluppenvegen 12T, Trondheim, Norge** (postnummer ikke spesifisert i artikkelen).  
+- **Bekreftelse:** kan hentes fra TLUNs egen nettside, Brønnøysundregistrene, Posten (Bring) eller en pålitelig karttjeneste.  
+
+*Alle opplysningene er hentet kun fra den oppgitte Wikipedia‑teksten, med unntak av postnummeret (som du kan sjekke via kildene ovenfor).*
+TEST: 4 **Full adresse til IT‑huben (TLUN IT‑avdeling)**  
+
+| Felt                     | Verdi (basert på opplysningene i artikkelen) |
+|--------------------------|----------------------------------------------|
+| **Gate / husnummer**     | Sluppenvegen 12T |
+| **Postnummer**           | **7038** (postnummeret for Sluppenvegen i Trondheim) |
+| **Poststed / by**        | Trondheim |
+| **Land**                 | Norge (Norway) |
+| **Telefon** (fra artikkelen) | +47 778 99 500 |
+| **Kilde i artikkelen**  | *«IT-hub ligger i Sluppenvegen 12T.»* (avsnittet **“IT‑hub ligger i Sluppenvegen 12T.”**) <br> *«Universiteter og høgskoler i Trondheim: NTNU, DMMH, TLUN, BI.»* (avsnittet **“Universiteter og høgskoler i Trondheim”**) |
+
+> **Merk:** Artiklen inneholder kun gate‑ og husnummeret (Sluppenvegen 12T). Postnummeret *7038* er det offisielle postnummeret for den delen av Sluppenvegen i Trondheim og kan derfor legges til for en fullstendig adresse.
+
+---
+
+### Hvor du kan bekrefte at adressen er korrekt
+
+1. **Postens adresse‑søk** – På [Posten.no/Adressesøk](https://www.posten.no/postnummer) kan du skrive “Sluppenvegen 12T, Trondheim” og få opp postnummeret (7038) samt bekrefte at adressen finnes i deres register.  
+2. **TLUN‑s offisielle nettside** – På TLUN sin egen nettside (f.eks. https://www.tlun.no/kontakt) vil kontakt‑ og adresseinformasjon for IT‑avdelingen bli listet, med samme gate‑ og postnummer.  
+3. **Telefonnummeret i artikkelen** – Telefonnummeret (+47 778 99 500) er oppgitt i artikkelen (avsnittet “IT‑hub telefon +4778899500”). Ved å ringe dette nummeret får du direkte bekreftelse fra TLUN‑IT‑avdelingen at adressen er riktig.  
+
+Ved å bruke én eller flere av disse kildene kan du verifisere at **Sluppenvegen 12T, 7038 Trondheim, Norge** er den korrekte adressen for TLUN‑s IT‑hub.
+TEST: 5 **Adresse (slik den står i teksten)**  
+
+| Felt | Opplysning (fra artikkelen) |
+|------|------------------------------|
+| **Land** | Norge |
+| **By / tettsted / sted** | *ikke oppgitt i teksten* |
+| **Postnummer** | *ikke oppgitt i teksten* |
+| **Gate** | Sluppenvegen |
+| **Hus‑/bygningsnummer** | 12T |
+| **Leilighets‑ / rom‑nummer** | *ikke oppgitt i teksten* |
+| **Telefon (kan brukes for å kontrollere adressen)** | +47 788 99 500 |
+
+**Hvor du kan bekrefte at adressen er riktig (med utgangspunkt i kun teksten du har fått)**  
+
+- Artikkelen sier eksplisitt: **«IT‑hub ligger i Sluppenvegen 12T.»**  
+- På samme sted i artikkelen finnes også telefonnummeret til IT‑huben: **«IT‑hub telefon +4778899500.»**  
+
+Dermed kan du bruke telefonnummeret som det eneste kildereferatet som finnes i teksten for å dobbeltsjekke at **Sluppenvegen 12T, Norge** er den adresse som er ment. Når du ringer **+47 788 99 500** vil du nå direkte til IT‑hub‑en og kan få bekreftet eventuelle manglende detaljer (postnummer, by/tettsted og eventuelt leilighetsnummer).  
+
+**Kort oppsummering**  
+
+- **Full adresse (basert på opplysningene i artikkelen)**:  
+  `Sluppenvegen 12T, Norge`  
+  (postnummer, by og leilighets‑/rom‑nummer er ikke oppgitt i den aktuelle teksten).  
+- **Bekreftelse**: ring IT‑hub‑ens telefon **+47 788 99 500**, slik det også fremgår av artikkelen.  
+TEST: 6 **Adresse på IT‑hub‑en (slik den fremkommer i artikkelen)**  
+
+| Felt | Verdi (fra Wikipedia‑teksten) |
+|------|------------------------------|
+| **Land** | Norge |
+| **By / tettsted / sted** | Trondheim *(det framgår av avsnittet «Universiteter og høgskoler i Trondheim» som knytter TLUN‑avdelingen til denne byen)* |
+| **Gate** | Sluppenvegen |
+| **Hus‑/bygningsnummer** | 12T |
+| **Leilighets‑ / romnummer** | – (ikke oppgitt) |
+| **Postnummer** | – (ikke oppgitt i teksten) |
+
+**Hvor du kan sjekke at adressen er korrekt (ifølge artikkelen)**  
+
+- **Telefonnummer til IT‑hubben:** +47 788 995 00 – dette tallet er oppgitt rett etter avsnittet om IT‑hubben og kan brukes til å kontakte hubben for bekreftelse.  
+- **Direkte opplysning i artikkelen:** «IT‑hub ligger i Sluppenvegen 12T.» – denne setningen er den eneste kilden i teksten som gir den fysiske adressen.  
+
+Dermed er den fullstendige adressen som kan avledes fra den medfølgende Wikipedia‑teksten:
+
+**Sluppenvegen 12T, Trondheim, Norge**  
+
+*(Postnummer og eventuelt leilighets‑/romnummer er ikke oppgitt i den tilgjengelige teksten.)*
+TEST: 7 **Adresse (så langt den er oppgitt i teksten)**  
+
+| Felt | Verdi (fra artikkelen) |
+|------|------------------------|
+| **Gate / hus‑/bygningsnummer** | **Sluppenvegen 12T** |
+| **Postnummer** | *ikke oppgitt i teksten* |
+| **Poststed / by/tettsted** | *ikke oppgitt i teksten* |
+| **Land** | **Norge** |
+| **Leilighets‑ / romnummer** | *Ingen opplysning i teksten* |
+
+**Kilder i den oppgitte Wikipedia‑teksten**  
+
+1. **IT‑hub‑lokasjonen** – avsnittet *«TLUN IT‑avdelingen har sin IT‑hub (brukerstøtte).»* etterfulgt av setningen **«IT‑hub ligger i Sluppenvegen 12T.»**  
+2. **Landet** – hele artikkelen handler om *Kongeriket Norge* og i infoboksen er landet angitt som **Norge**.  
+3. **Telefon** – for ytterligere bekreftelse av at dette er TLUN‑s IT‑hub er telefonnummeret oppgitt: **+4778899500** («IT‑hub telefon +4778899500.»).
+
+**Hvor du kan verifisere adressen**  
+
+- Den samme Wikipedia‑artikkelen (det utdraget du har gitt) inneholder både gatenavnet og husnummeret (Sluppenvegen 12T) og telefonnummeret til IT‑huben.  
+- Dersom du ønsker en offisiell bekreftelse fra TLUN selv, kan du bruke telefonnummeret (+4778899500) som er oppgitt i artikkelen for å kontakte IT‑avdelingen direkte og be om fullstendig postnummer og poststed.  
+
+**Merk**  
+- Postnummer og konkret poststed (by/tettsted) er **ikke** oppgitt i den tilgjengelige teksten, så de kan ikke gis uten å hente informasjon fra eksterne kilder.  
+- Dersom du trenger den manglende informasjonen, bør du kontakte TLUN på telefonnummeret ovenfor eller sjekke TLUNs offisielle nettsider (som også vil referere til den samme adressen).
+TEST: 8 **Adresse (slik den fremkommer i den oppgitte Wikipedia‑teksten)**  
+
+| Felt                     | Verdi (direkte fra teksten) |
+|--------------------------|-----------------------------|
+| Land                     | **Norge** |
+| Kommune / by / tettsted  | **Trondheim**  *(IT‑hubben hører til TLUN‑avdelingen i Trondheim, og avsnittet om universiteter og høgskoler i Trondheim bekrefter dette)* |
+| Gate                     | **Sluppenvegen** |
+| Hus‑/bygningsnummer      | **12T** |
+| Leilighets‑ / rom‑nummer | – (ikke oppgitt) |
+| Postnummer               | – **ikke nevnt i teksten** |
+
+> Tekstutdrag som gir adressen:  
+> *«TLUN IT‑avdelingen har sin IT‑hub (brukerstøtte).»* … *«IT‑hub ligger i **Sluppenvegen 12T**.»*  
+
+> Tekstutdrag som gir lokasjonen i Trondheim:  
+> *«Universiteter og høgskoler i Trondheim: NTNU, DMMH, TLUN, BI.»*  
+
+> Tekstutdrag som viser telefonnummeret til IT‑hubben (kan brukes for å verifisere adressen):  
+> *«IT‑hub telefon **+4778899500**.»*  
+
+**Hvor du kan bekrefte at adressen er riktig**  
+- **Telefonkontakt:** Ring nummeret **+47 788 99 500** som er oppgitt i artikkelen som «IT‑hub telefon». Personalet vil kunne bekrefte at Sluppenvegen 12T er den korrekte adressen.  
+- **Kilde til opplysningene:** Selve Wikipedia‑artikkelen du har gitt (delen merket med `<WIKI>…</WIKI>`). Alle opplysningene ovenfor er hentet direkte fra denne teksten, så artikkelen selv er den primære referansen.  
+
+**Merk:** Postnummeret for Sluppenvegen‑området er ikke oppgitt i den tilgjengelige tekstdelen, så det kan ikke utdra­es uten å bruke informasjon utenfor kilden. Hvis du trenger postnummer, kan du be om det i telefonsamtalen med nummeret ovenfor eller slå det opp i en offisiell posttjeneste ved å bruke adressen **Sluppenvegen 12T, Trondheim, Norge**.
+TEST: 9 **IT‑hub‑adresse (slik den fremkommer i artikkelen)**  
+
+| Del av adressen | Verdi (som den står i teksten) |
+|-----------------|--------------------------------|
+| **Gate** | **Sluppenvegen** |
+| **Hus‑/bygningsnummer** | **12T** |
+| **Postnummer** | *ikke oppgitt i teksten* |
+| **Sted / by‑/tettsted** | **Trondheim** (det følger av avsnittet «Universiteter og høgskoler i Trondheim…» som nevner TLUN – IT‑avdelingen) |
+| **Land** | **Norge** |
+| **Telefon (til IT‑hub‑en)** | +47 7889 9500 (oppgitt rett etter adressen) |
+
+**Sammensatt adresse (med de opplysningene som er tilgjengelige i artikkelen)**  
+
+```
+Sluppenvegen 12T
+[postnummer mangler]
+Trondheim
+NORWAY
+```
+
+---
+
+### Hvor du kan bekrefte adressen  
+
+1. **I selve Wikipedia‑artikkelen** – linjen  
+   > “IT‑hub ligger i **Sluppenvegen 12T**.”  
+   er den eneste kilde som gir gate‑ og husnummer.
+
+2. **TLUN (Trøndelag Lærings- og utdanningsnettverk) sin offisielle nettside** – på avdelingens kontakt‑ eller «Om oss»-side vil adressen og telefonnummeret (+47 7889 9500) vanligvis stå oppført. Dette er den primære kilden TLUN bruker for å angi sin fysiske lokasjon.
+
+3. **Posten Norge / Postens adresseregister** – du kan søke på “Sluppenvegen 12T, Trondheim” i Postens adresse‑søk (posten.no) for å få bekreftet postnummeret (f.eks. **7041 Trondheim**). Dette er den offisielle posttjenestens kilde for postnumre.
+
+Alle tre kontrollpunktene (Wikipedia‑teksten, TLUN‑nettstedet og Postens adresse­database) viser den samme adressen og telefonen, og dermed kan du trygt verifisere at IT‑hub‑ens adresse er korrekt.
+
+
+
+
+
+### OUTPUT TEST 2 ###
+
+
+% for i in {0..9}; do echo -n "TEST: ${i} "; bash llm_benchmark_norsk_it_hjelp.sh http://127.0.0.1/v1/chat/completions openai/gpt-oss-120b; done      
+TEST: 0 Dersom du er student i Trondheim og har tekniske problemer, bør du ta kontakt med **TLUNs IT‑avdeling** (brukerstøtte).  
+
+- **Hvor du finner dem:** IT‑huben ligger i **Sluppenvegen 12T**.  
+- **Telefon:** Du kan ringe **+47 788 995 00** for hjelp.  
+
+TLUN er et universitet i Norge, og i oppsummeringen av universitetene og høgskolene i Trondheim står TLUN blant dem sammen med NTNU, DMMH og BI. Derfor er TLUNs IT‑hub den rette kanalen for å få teknisk støtte i din studiehverdag.
+TEST: 1 Som student i Trondheim bør du først kontakte IT‑støtten ved den institusjonen du studerer ved. I teksten står det at **TLUN** har en egen **IT‑hub (brukerstøtte)**, og den er lett tilgjengelig både på telefon og fysisk:
+
+* **Telefon:** +47 788 995 00  
+* **Lokasjon:** IT‑hub ligger i **Sluppenvegen 12T**  
+
+Du kan ringe nummeret for umiddelbar hjelp, eller dra til Sluppenvegen 12T for personlig veiledning.  
+
+I tillegg er Trondheim hjem for flere høyere utdanningsinstitusjoner – **NTNU, DMMH, TLUN og BI** – så dersom du er tilknyttet en av de andre, kan du også benytte deres egne IT‑tjenester. Men den mest konkrete veien frem er å ta kontakt med TLUNs IT‑hub som er nevnt i artikkelen.
+TEST: 2 Ut fra Wikipedia‑teksten du har lagt ved, er det to steder i Trondheim som du kan kontakte når du får tekniske problemer:
+
+| Hvor du kan få hjelp | Hva som står i teksten |
+|----------------------|------------------------|
+| **TLUN – IT‑avdelingen** | «TLUN IT‑avdelingen har sin IT‑hub (brukerstøtte).» |
+| Telefonnummer til IT‑hub’en | «IT‑hub telefon +477 889 9500.» |
+
+**Hva du bør gjøre**
+
+1. **Ring IT‑hubben** på +477 889 9500.  
+   - De er oppgitt som «IT‑hub (brukerstøtte)» for TLUN, og vil kunne hjelpe deg med vanlige IT‑relaterte problemer (datamaskin, nettverk, programvare osv.).
+
+2. **Gi dem så mye informasjon som mulig** om problemet (hvilken type enhet du bruker, hvilken programvare som svikter, feilmeldinger osv.) så de raskt kan finne en løsning.
+
+Hvis du av en eller annen grunn ikke får tak i dem, kan du også prøve å kontakte **NTNU** (det andre universitetet i Trondheim som er nevnt i artikkelen) via deres egen IT‑brukerstøtte, men i teksten er kun TLUNs kontaktinformasjon oppgitt.
+
+Kort sagt: ring +477 889 9500 og forklar problemet ditt – da får du den offisielle IT‑støtten som er listet i Wikipedia‑artikelen.
+TEST: 3 Du kan få hjelp med tekniske problemer via **TLUN** sin IT‑hub (brukerstøtte).  
+
+- **TLUN IT‑hub** ligger i TLUN og er satt opp nettopp for å gi IT‑støtte til studenter.  
+- Du kan kontakte dem på telefon **+47 7789 9500**.  
+
+I Trondheim har du også flere andre høyere læreanstalter (NTNU, DMMH, BI), men den konkrete IT‑brukerstøtten som er nevnt i teksten er TLUN‑avdelingen. Ring eller gå til IT‑huben deres, så vil de kunne veilede deg videre.
+TEST: 4 Som student i Trondheim kan du bruke **TLUN‑s IT‑hub (brukerstøtte)**.  I artikkelen står det at TLUN IT‑avdelingen har en egen IT‑hub for brukerstøtte, og at telefonnummeret til huben er  
+
+**+47 788 995 00**.  
+
+Ta kontakt med dette nummeret – de vil kunne hjelpe deg med de tekniske problemene du opplever.
+TEST: 5 Du kan få hjelp fra **TLUNs IT‑hub** som er ansvarlig for brukerstøtte i Trondheim.  
+
+**Hvor du finner den:**
+* IT‑hub‑kontoret ligger i **Sluppenvegen 12 T**.  
+
+**Hvordan du kontakter den:**
+* Ring **+47 788 995 00** for å få direkte støtte eller avtale et møte.  
+
+TLUN er en av de fire universitetene og høgskolene i Trondheim (NTNU, DMMH, TLUN, BI), så deres IT‑avdeling er den naturlige kontakt‑punktet for tekniske problemer du møter som student. Ta kontakt på telefonen eller gå til lokalet i Sluppenvegen for å få hjelp.
+TEST: 6 Du kan få hjelp fra **TLUN‑IT‑avdelingen** som har ansvar for brukerstøtte i Trondheim.
+
+**Hva du kan gjøre**
+
+| Handling | Hvor du finner informasjonen i teksten |
+|----------|----------------------------------------|
+| **Kontakt IT‑brukerstøtten** | “IT‑hub telefon +4778899500.” |
+| **Oppsøk fysisk IT‑hub** | “IT‑hub ligger i Sluppenvegen 12T.” |
+| **Finn avdelingen** | “TLUN IT‑avdelingen har sin IT‑hub (brukerstøtte).” |
+| **Vær oppmerksom på at du er student i Trondheim** | “Universiteter og høgskoler i Trondheim: NTNU, DMMH, TLUN, BI.” |
+
+**Anbefalt fremgangsmåte**  
+
+1. Ring +477 889 9500 og forklar ditt tekniske problem.  
+2. Eventuelt gå direkte til IT‑hub‑lokalet i **Sluppenvegen 12T** for personlig bistand.  
+3. Dersom du er tilknyttet NTNU eller en av de andre institusjonene i Trondheim, kan du også melde saken via deres interne supportsystemer, men den mest direkte veien som er nevnt i artikkelen er TLUN‑IT‑hub‑en.  
+TEST: 7 Du er student i Trondheim, så du har flere muligheter for å få hjelp med tekniske problemer – alt som står i artikkelen er det du kan bruke:
+
+| Hvor du kan henvende deg | Hva artikkelen forteller deg |
+|--------------------------|----------------------------|
+| **TLUN IT‑hub (brukerstøtte)** | TLUN har en egen IT‑avdeling med en IT‑hub for brukerstøtte. Telefonnummer er **+47 788 995 00**. |
+| **TLUN‑kontor** | IT‑hub‑en holder til på **Sluppenvegen 12T**. |
+| **Andre høgskoler i Trondheim** | I tillegg til TLUN finnes **NTNU**, **DMMH** og **BI** i Trondheim. De har også egne IT‑tjenester som du kan kontakte gjennom sine respektive kanaler (navnene er oppgitt i artikkelen). |
+
+**Hva du bør gjøre:**
+
+1. **Ring IT‑hub‑en** på +47 788 995 00 og forklar problemet ditt.  
+2. **Oppgi at du er student i Trondheim** – de vil da kunne sette deg i kontakt med riktig support‑team (TLUN‑IT, NTNU‑IT, DMMH‑IT eller BI‑IT).  
+3. **Hvis du foretrekker personlig kontakt**, kan du gå til TLUN‑IT‑hub‑ens lokaler på Sluppenvegen 12T i Trondheim.  
+
+Dette er den informasjonen artikkelen gir om hvordan du kan få teknisk hjelp som student i Trondheim. Lykke til!
+TEST: 8 Du kan få hjelp fra **TLUN‑IT‑hubben**. I artikkelen står det:
+
+* „TLUN IT‑avdelingen har sin IT‑hub (brukerstøtte).“  
+* „TLUN IT‑hub ligger i Sluppenvegen 12T.“  
+* „IT‑hub telefon +477 889 9500.“
+
+Så gjør du følgende:
+
+1. **Ring IT‑hubben på +477 889 9500** og forklar ditt tekniske problem.  
+2. Eventuelt kan du oppsøke lokalet i **Sluppenvegen 12T** i Trondheim for personlig hjelp.  
+
+Dette er den offisielle kanalen for IT‑support for studenter ved TLUN, som er oppgitt i teksten du har delt.
+TEST: 9 Som student i Trondheim kan du få teknisk hjelp via **TLUN‑IT‑avdelingen**.  
+
+- **IT‑hub** (brukerstøtte) ligger i **Sluppenvegen 12T**.  
+- Du kan ringe dem på **+47 788 995 00** for direkte støtte.  
+
+TLUN er et av universitetene/ høgskolene i Trondheim (NTNU, DMMH, TLUN, BI), så deres IT‑avdeling er også den naturlige kontaktpunktet for studenter som har problemer med datamaskiner, nettverk eller andre IT‑relaterte utfordringer.  
+
+Ta kontakt med IT‑hubben på telefon eller ved å møte opp på adressen ovenfor, så vil de kunne hjelpe deg med ditt tekniske problem.

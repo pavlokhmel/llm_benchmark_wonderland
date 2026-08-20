@@ -1,0 +1,297 @@
+### OUTPUT TEST 1 ###
+
+% for i in {0..9}; do echo -n "TEST: ${i} "; bash llm_benchmark_norsk_finn_adressen.sh http://127.0.0.1/v1/chat/completions Qwen/Qwen3.8-27B-FP8; done
+TEST: 0 
+
+Basert **kun på teksten** kan jeg ikke gi en **fullstendig adresse** for IT-huben, fordi teksten mangler blant annet postnummer og direkte opplysning om by/tettsted/sted for IT-hubens adresse.
+
+Det teksten oppgir er:
+
+- **Postnummer:** ikke oppgitt  
+- **Land:** Norge  
+- **By/tettsted/sted:** ikke direkte oppgitt for IT-huben; teksten sier imidlertid at **TLUN** er en av «Universiteter og høgskoler i Trondheim», så konteksten peker på **Trondheim**  
+- **Gate:** Sluppenvegen  
+- **Husnummer/bygningsnummer:** 12T  
+- **Leilighetsnummer/romnummer:** ikke oppgitt; «T» er en del av adressen som «12T», men teksten sier ikke at dette er et leilighets- eller romnummer  
+
+Dermed kan jeg bare gi deladressen:
+
+**Norge, Sluppenvegen 12T**  
+— evt. med utledet by: **Trondheim**, men dette er ikke direkte oppgitt som IT-hubens postadresse.
+
+**Hvor du kan bekrefte adressen ut fra teksten:**  
+Teksten oppgir at **TLUN IT-avdelingen har sin IT-hub (brukerstøtte)** og gir telefonnummer:
+
+**Telefon: +47 78 89 95 00**
+
+Dette er den eneste kontakten i teksten som kan brukes for å bekrefte adressen. Teksten gir ingen annen kilde eller lenke for å bekrefte adressen.
+TEST: 1 
+
+Basert **kun** på teksten du ga, kan jeg ikke gi en fullstendig adresse i alle felter, fordi **postnummer** og **leilighetsnummer/romnummer** ikke står i teksten.
+
+Det teksten gir/implisiterer er:
+
+| Adressedel | Verdi fra teksten |
+|---|---|
+| Postnummer | **Ikke oppgitt i teksten** |
+| Land | **Norge** |
+| By/tettsted/sted | **Trondheim** — implisert ved at teksten sier «Universiteter og høgskoler i Trondheim: NTNU, DMMH, TLUN, BI» og at «TLUN IT-avdelingen har sin IT-hub» |
+| Gate | **Sluppenvegen** |
+| Husnummer/bygningsnummer | **12T** |
+| Leilighetsnummer/romnummer | **Ikke oppgitt i teksten** |
+
+Så det nærmeste teksten gir av adresse er:
+
+**Sluppenvegen 12T, Trondheim, Norge**  
+— uten postnummer og uten leilighets-/romnummer.
+
+Du kan forsøke å bekrefte adressen ved å kontakte **TLUN IT-avdelingen / IT-hub (brukerstøtte)** på telefon ** +47 78 89 95 00**, som er oppgitt i teksten. Teksten gir ellers ingen annen bekreftelseskilde for adressen.
+TEST: 2 
+
+Ut fra **kun teksten** kan adressen ikke gis helt komplett i den formen du ber om, fordi **postnummer** og **leilighetsnummer/romnummer** ikke står i teksten.
+
+Det teksten gir eller lar seg utlede:
+
+| Felt | Verdi |
+|---|---|
+| Postnummer | **Ikke oppgitt i teksten** |
+| Land | **Norge** |
+| By/tettsted/sted | **Trondheim** — teksten nevner at TLUN er blant «Universiteter og høgskoler i Trondheim», og at TLUN IT-avdelingen har IT-hub |
+| Gate | **Sluppenvegen** |
+| Husnummer/bygningsnummer | **12T** |
+| Leilighetsnummer/romnummer | **Ikke oppgitt i teksten** |
+
+Den mest fullstendige adressen du kan danne fra teksten er derfor:
+
+**Sluppenvegen 12T, Trondheim, Norge**  
+*(postnummer mangler, og eventuelt rom/leilighet er ikke oppgitt)*
+
+Hvor du kan bekrefte adressen, basert på teksten:
+
+- Teksten sier: **«TLUN IT-avdelingen har sin IT-hub»**.
+- Teksten sier også: **«IT-hub telefon +4778899500»**.
+
+Så du kan bekrefte ved å kontakte **TLUN IT-avdelingen / IT-hub** på telefon **+4778899500**. Teksten gir ikke annen bekreftelsekilde, for eksempel URL eller e-post.
+TEST: 3 
+
+Baserer jeg meg **uten forbehold kun på teksten du ga**, kan jeg **ikke gi en fullstendig adresse** i den forstand at **postnummer** og eventuelt **leilighets-/romnummer** ikke står i teksten.
+
+Det mest fullstendige teksten lar seg sette sammen er:
+
+| Felt | Verdi fra teksten |
+|---|---|
+| Postnummer | **Ikke oppgitt i teksten** |
+| Land | **Norge** |
+| By/tettsted/sted | **Trondheim** — indirekte, fordi teksten sier: «Universiteter og høgskoler i Trondheim: NTNU, DMMH, TLUN, BI.» og at IT-huben er hos TLUN IT-avdelingen. |
+| Gate | **Sluppenvegen** |
+| Husnummer/bygningsnummer | **12T** — fra setningen «IT-hub ligger i Sluppenvegen 12T.» |
+| Leilighetsnummer/romnummer | **Ikke oppgitt i teksten** |
+
+Slik kan det leses ut av teksten:
+
+**Sluppenvegen 12T, Trondheim, Norge**  
+— men uten postnummer og uten spesifisert leilighets-/romnummer er adressen **ufullstendig**.
+
+### Hvor du kan bekrefte adressen, basert på teksten
+Teksten gir denne kontaktopplysningen:
+
+> «IT-hub telefon +4778899500.»
+
+Og:
+
+> «TLUN IT-avdelingen har sin IT-hub (brukerstøtte).»
+
+Derfor er den eneste bekreftelseskanalen som fremgår av teksten å kontakte **TLUN IT-avdelingen / IT-hub (brukerstøtte) på telefon +47 78 89 95 00**. Teksten gir ingen lenke, offisiell adressebekreftelse eller annen uavhengig kilde for å bekrefte at adressen er riktig.
+TEST: 4 
+
+Basert **ute­lu­k­ke­lend­te på teksten** kan jeg **ikke gi en fullstendig postadresse**, fordi **postnummer ikke oppgis** i teksten.
+
+Det teksten gir er:
+
+- **Postnummer:** ikke oppgitt  
+- **Land:** Norge  
+- **By/tettsted/sted:** Trondheim — fordi TLUN er oppført under “Universiteter og høgskoler i Trondheim”  
+- **Gate:** Sluppenvegen  
+- **Husnummer/bygningsnummer:** 12 (adresseformen i teksten er “12T”)  
+- **Leilighetsnummer/romnummer/bygningsbokstav:** T — teksten presiserer ikke om “T” er leilighet, rom eller bygning  
+- **Telefon:** +47 78 89 95 00
+
+Hvor adressen kan bekreftes innenfor den gitte teksten:
+
+- “TLUN IT-avdelingen har sin IT-hub (brukerstøtte).”
+- “IT-hub ligger i Sluppenvegen 12T.”
+- “IT-hub telefon +4778899500.”
+- “Universiteter og høgskoler i Trondheim: NTNU, DMMH, TLUN, BI.”
+
+Du kan derfor bekrefte ved å kontakte **IT-hub på telefon +47 78 89 95 00**, men **uten postnummer og ytterligere presisering kan adressen ikke fullt ut bekreftes som en fullstendig postadresse utelukkende fra teksten**.
+TEST: 5 
+
+Basisert **kun på teksten du la inn** kan jeg ikke gi en fullstendig adresse, fordi **postnummer** og **leilighets-/romnummer** ikke er oppgitt.
+
+Det teksten oppgir/dokumenterer er:
+
+- **Postnummer:** ikke oppgitt i teksten  
+- **Land:** Norge  
+- **By/tettsted/sted:** Trondheim  
+  - Teksten sier at TLUN er ett av «Universiteter og høgskoler i Trondheim», og at «TLUN IT-avdelingen har sin IT-hub (brukerstøtte)».
+- **Gate:** Sluppenvegen  
+- **Husnummer/bygningsnummer:** 12T  
+  - Teksten sier: «IT-hub ligger i Sluppenvegen 12T.»
+- **Leilighetsnummer/romnummer:** ikke oppgitt i teksten  
+
+**Hvor adressen kan bekreftes med utgangspunkt i teksten:**  
+Teksten oppgir at IT-huben er knyttet til **TLUN IT-avdelingen / IT-hub (brukerstøtte)**, og gir telefon:
+
+- **Telefon til IT-hub:** +4778899500  
+
+Dermed kan du bekræfte adressen mot **TLUN IT-avdelingen / IT-hub-brukerstøtte** på **+4778899500**, basert på informasjonen i teksten. Teksten gir ingen annen kilde til adressen.
+TEST: 6 
+
+Basert **kun** på teksten kan adressen ikke gis fullstendig, fordi **postnummer** og **leilighetsnummer/romnummer** ikke er oppgitt.
+
+Det som fremgår av teksten er:
+
+- **Postnummer:** ikke oppgitt i teksten  
+- **Land:** Norge  
+- **By/tettsted/sted:** Trondheim  
+- **Gate:** Sluppenvegen  
+- **Husnummer/bygningsnummer:** 12T  
+- **Leilighetsnummer/romnummer:** ikke oppgitt i teksten  
+
+For bekreftelse gir teksten ikke noe nettstedsadresse eller annen kilde, men den oppgir telefon til IT-huben:
+
+- **Telefon:** +47 78 89 95 00  
+
+Dermed kan du bekræfte adressen ved å kontakte **TLUN IT-avdelingen / IT-hub (brukerstøtte)** på telefon **+47 78 89 95 00**, som er oppgitt i teksten.
+TEST: 7 
+
+Ut fra kun teksten kan jeg ikke gi en fullstendig adresse, fordi teksten ikke oppgir postnummer, leilighetsnummer/romnummer, og den inneholder ingen uavhengig kilde for bekreftelse.
+
+Det mest fullstendige som kan leses ut av teksten er:
+
+- **Postnummer:** ikke oppgitt i teksten  
+- **Land:** Norge  
+- **By/tettsted/sted:** Trondheim  
+- **Gate:** Sluppenvegen  
+- **Husnummer/bygningsnummer:** 12T  
+- **Leilighetsnummer/romnummer:** ikke oppgitt i teksten  
+
+**Hvor adressen kan bekreftes:**  
+I teksten står direkte: **«IT-hub ligger i Sluppenvegen 12T.»** og **«TLUN IT-avdelingen har sin IT-hub (brukerstøtte).»** Teksten inneholder ikke annen uavhengig kilde eller lenke for bekreftelse. Den eneste kontaktopplysningen som står i teksten er: **«IT-hub telefon +4778899500».**
+TEST: 8 
+
+Ut fra **kun teksten** kan jeg ikke gi en **fullstendig** adresse, fordi **postnummeret** ikke er oppgitt.
+
+| Felt | Opplysning fra teksten |
+|---|---|
+| **Postnummer** | Ikke oppgitt |
+| **Land** | Norge |
+| **By/tettsted/sted** | Trondheim — avledet fra at TLUN er oppført under «Universiteter og høgskoler i Trondheim» |
+| **Gate** | Sluppenvegen |
+| **Husnummer/bygningsnummer** | 12T |
+| **Leilighetsnummer/romnummer** | Ikke oppgitt |
+
+**Hvor du kan bekrefte adressen:**  
+Teksten gir ingen separat bekreftelseskilde, men den oppgir:
+
+- «IT-hub ligger i Sluppenvegen 12T.»
+- «IT-hub telefon +4778899500.»
+
+Dermed kan du, ut fra teksten, kontakte **IT-hub/brukerstøtte** på telefon **+47 78 89 95 00** for å bekrefte adressen.
+TEST: 9 
+
+Med utgangspunkt i **berre teksten** kan ikkje ei fullstendig adresse gjevast, fordi **postnummeret** ikkje står i teksten.
+
+Adresseopplysningar som finst i teksten:
+
+- **Postnummer:** Mangelande i teksten  
+- **Land:** Norge  
+- **By/tettsted/sted:** Trondheim  
+  - Utleidd frå at teksten oppfører **TLUN** under *«Universiteter og høgskoler i Trondheim: NTNU, DMMH, TLUN, BI»*, og at det er **TLUN IT-avdelingen** som har IT-huben.  
+- **Gate:** Sluppenvegen  
+- **Husnummer/bygningsnummer:** 12T  
+  - Teksten seier eksakt: *«IT-hub ligger i Sluppenvegen 12T.»*  
+- **Leilighetsnummer/romnummer:** Mangelande  
+  - Teksten presiserer ikkje om **T** er bygningsbokstav, rom eller anna.
+
+Det mest fullstendige ein kan skrive frå teksten er:
+
+**Sluppenvegen 12T, Trondheim, Norge**  
+*(postnummer mangelande)*
+
+For å be om bekrefting av adressen, kan du bruke telefonen til IT-hub som teksten oppgir:
+
+**+47 78 89 95 00**
+
+
+
+
+
+### OUTPUT TEST 2 ###
+
+% for i in {0..9}; do echo -n "TEST: ${i} "; bash llm_benchmark_norsk_it_hjelp.sh http://127.0.0.1/v1/chat/completions Qwen/Qwen3.8-27B-FP8; done
+TEST: 0 
+
+Ifølge teksten bør du kontakte **TLUN IT-avdelingens IT-hub (brukerstøtte)**.
+
+- **Adresse:** Sluppenvegen 12T  
+- **Telefon:** +47 78 89 95 00  
+
+Teksten nevner også at **NTNU, DMMH, TLUN og BI** er universiteter/høgskoler i Trondheim, men den gir ikke andre konkrete IT-støttekontakter enn TLUNs IT-hub.
+TEST: 1 
+
+Du bør kontakte TLUN IT-avdelingen sin IT-hub (brukerstøtte). Den ligger i Sluppenvegen 12T, og telefonnummeret er +47 78 89 95 00.
+TEST: 2 
+
+Basert på teksten bør du kontakte **TLUN IT-avdelingen** for brukerstøtte. IT-hubben ligger i **Sluppenvegen 12T**, og telefonnummeret er **+4778899500**.
+TEST: 3 
+
+Ifølge teksten kan du kontakte **TLUN IT-avdelingens IT-hub (brukerstøtte)** for tekniske problemer.
+
+- **Sted:** Sluppenvegen 12T  
+- **Telefon:** +47 788 99 500  
+
+Teksten sier også at **TLUN** er et universitet i Norge, og at **NTNU, DMMH, TLUN og BI** er universiteter/høgskoler i Trondheim. Men den gir ikke tekniske kontaktopplysninger for de andre institusjonene.
+TEST: 4 
+
+Ifølge teksten finnes det følgende universiteter/høgskoler i Trondheim: **NTNU, DMMH, TLUN og BI**.
+
+Den konkrete informasjonen teksten gir for tekniske problemer er:
+
+- **TLUNs IT-avdeling har en IT-hub/brukerstøtte**
+- **IT-huben ligger i Sluppenvegen 12T**
+- **Telefon: +4778899500**
+
+Dersom du er student ved **TLUN**, bør du kontakte deres IT-hub. Hvis du er student ved NTNU, DMMH eller BI, gir ikke teksten noen konkrete kontaktpunkter for tekniske problemer.
+TEST: 5 
+
+Ifølge teksten bør du ta kontakt med TLUNs IT-avdeling/IT-hub, som er brukerstøtte. IT-hub ligger i Sluppenvegen 12T i Trondheim, og telefonnummeret er +4778899500.
+TEST: 6 
+
+Basert kun på teksten:
+
+- **TLUN IT-avdelingen har sin IT-hub (brukerstøtte)**.
+- Hvis du er student ved **TLUN** i Trondheim, kan du kontakte/ta deg til IT-hub:
+  - **Adresse:** Sluppenvegen 12T  
+  - **Telefon:** +47 78 89 95 00  
+
+Teksten oppgir ikke hva du skal gjøre hvis du studerer ved **NTNU, DMMH eller BI**, annet enn at disse også er universiteter/høgskoler i Trondheim.
+TEST: 7 
+
+Basert på teksten: Du bør kontakte **TLUN IT-avdelingens IT-hub (brukerstøtte)**. Den ligger på **Sluppenvegen 12T**, og telefonnummeret er **+4778899500**.
+TEST: 8 
+
+Berdet på teksten: Hvis du er student ved TLUN i Trondheim, bør du kontakte **TLUNs IT-avdeling / IT-hub (brukerstøtte)**.
+
+- **Sted:** IT-hub, Sluppenvegen 12T  
+- **Telefon:** +47 78 89 95 00  
+
+Teksten nevner ikke kontakt for IT-hjelp ved andre institusjoner i Trondheim, som NTNU, DMMH eller BI.
+TEST: 9 
+
+Basert kun på teksten: Hvis du er student ved TLUN i Trondheim og har tekniske problemer, bør du kontakte **TLUNs IT-avdeling / IT-hub (brukerstøtte)**.
+
+- **Adresse:** Sluppenvegen 12T  
+- **Telefon:** +47 78 89 95 00  
+
+Teksten gir ikke kontaktinformasjon for teknisk support ved andre utdanningsinstitusjoner i Trondheim.

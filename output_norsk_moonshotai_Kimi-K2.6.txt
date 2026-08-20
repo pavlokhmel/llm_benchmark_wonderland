@@ -1,0 +1,183 @@
+### OUTPUT TEST 1 ###
+
+% for i in {0..9}; do echo -n "TEST: ${i} "; bash llm_benchmark_norsk_finn_adressen.sh http://127.0.0.1/v1/chat/completions moonshotai/Kimi-K2.6; done 
+TEST: 0  Basert på teksten er opplysningene om IT-huben følgende:
+
+*   **Postnummer:** Ikke oppgitt i teksten.
+*   **Land:** Norge.
+*   **By/tettsted/sted:** Trondheim (teksten lister TLUN under «Universiteter og høgskoler i Trondheim»).
+*   **Gate:** Sluppenvegen.
+*   **Husnummer/bygningsnummer:** 12T.
+*   **Leilighetsnummer/romnummer:** Ikke oppgitt i teksten.
+
+**Hvor du kan bekrefte at adressen er riktig:**  
+Det kan bekreftes i den foreliggende teksten, der det står at «IT-hub ligger i Sluppenvegen 12T», og at TLUN er et universitet som er lokalisert i Trondheim (oppført blant «Universiteter og høgskoler i Trondheim»).
+TEST: 1  Basert på den oppgitte teksten er dette hva som står om IT-hubens adresse:
+
+* **Gate og husnummer/bygningsnummer:** Sluppenvegen 12T  
+* **By/tettsted/sted:** Trondheim (teksten lister TLUN under «Universiteter og høgskoler i Trondheim»)  
+* **Land:** Norge  
+* **Postnummer:** Ikke oppgitt i teksten.  
+* **Leilighetsnummer/romnummer:** Ikke oppgitt i teksten.
+
+Du kan bekrefte opplysningene i den medfølgende teksten, der det står:  
+*«TLUN IT-avdelingen har sin IT-hub (brukerstøtte).»* og *«IT-hub ligger i Sluppenvegen 12T.»*, og at TLUN er plassert i Trondheim via setningen *«Universiteter og høgskoler i Trondheim: NTNU, DMMH, TLUN, BI.»*
+TEST: 2  Ifølge den oppgitte teksten er adressen til IT-huben:
+
+**Sluppenvegen 12T, Trondheim, Norge**
+
+Enkeltelementer fra teksten:
+*   **Land:** Norge (teksten angir at TLUN er et universitet i Norge)
+*   **By/tettsted/sted:** Trondheim (teksten lister TLUN under «Universiteter og høgskoler i Trondheim: NTNU, DMMH, TLUN, BI»)
+*   **Gate:** Sluppenvegen
+*   **Husnummer/bygningsnummer:** 12T
+*   **Postnummer:** *Ikke oppgitt i teksten.*
+*   **Leilighetsnummer/romnummer:** *Ikke oppgitt i teksten.*
+
+**Hvor du kan bekrefte det:**
+I den medfølgende teksten bekreftes adressen av følgende tre setninger:
+1. «Universiteter og høgskoler i Trondheim: NTNU, DMMH, TLUN, BI.» – plasserer TLUN i Trondheim.
+2. «TLUN IT-avdelingen har sin IT-hub (brukerstøtte).» – knytter IT-hubben til TLUN.
+3. «IT-hub ligger i Sluppenvegen 12T.» – angir den konkrete adressen.
+
+Dette er den eneste adresseinformasjonen om IT-huben som finnes i teksten.
+TEST: 3  Ifølge teksten er den fullstendige adresseinformasjonen som kan trekkes ut om IT-huben:
+
+* **Gate:** Sluppenvegen
+* **Husnummer/bygningsnummer:** 12T
+* **By/tettsted/sted:** Trondheim (teksten lister TLUN under «Universiteter og høgskoler i Trondheim»)
+* **Land:** Norge
+* **Postnummer:** *Ikke oppgitt i teksten*
+* **Leilighetsnummer/romnummer:** *Ikke oppgitt i teksten*
+
+Du kan bekrefte dette i følgende setninger fra den oppgitte teksten:
+
+* «TLUN IT-avdelingen har sin IT-hub (brukerstøtte).»
+* «IT-hub ligger i Sluppenvegen 12T.»
+* «Universiteter og høgskoler i Trondheim: NTNU, DMMH, TLUN, BI.»
+TEST: 4  Ifølge den oppgitte teksten er adressen til IT-huben:
+
+**Sluppenvegen 12T, Trondheim, Norge**
+
+De enkelte elementene som finnes i teksten, er:
+*   **Gate:** Sluppenvegen
+*   **Husnummer/bygningsnummer:** 12T
+*   **By/tettsted/sted:** Trondheim (det fremgår at TLUN er blant «Universiteter og høgskoler i Trondheim»)
+*   **Land:** Norge (teksten oppgir at «TLUN er et universitet i Norge»)
+
+De følgende elementene er **ikke oppgitt** i teksten:
+*   **Postnummer**
+*   **Leilighetsnummer/romnummer** (12T angis som en del av husnummeret/adresselinjen og det spesifiseres ikke noe romnummer i tillegg)
+
+Du kan bekrefte adressen i selve teksten ovenfor, hvor det står: «TLUN IT-avdelingen har sin IT-hub (brukerstøtte)» og «IT-hub ligger i Sluppenvegen 12T». At TLUN ligger i Trondheim, bekreftes av setningen: «Universiteter og høgskoler i Trondheim: NTNU, DMMH, TLUN, BI.»
+TEST: 5  Basert på den oppgitte teksten er dette de tilgjengelige opplysningene om IT-hubens adresse:
+
+*   **Postnummer:** Ikke oppgitt i teksten
+*   **Land:** Norge
+*   **By/tettsted/sted:** Trondheim
+*   **Gate:** Sluppenvegen
+*   **Husnummer/bygningsnummer:** 12T
+*   **Leilighetsnummer/romnummer:** Ikke oppgitt i teksten
+
+**Hvor adressen bekreftes i teksten:**
+At IT-huben ligger i **Sluppenvegen 12T**, bekreftes direkte i setningen: *«IT-hub ligger i Sluppenvegen 12T.»*  
+At TLUN (og dermed IT-avdelingens IT-hub) befinner seg i **Trondheim**, bekreftes av setningen: *«Universiteter og høgskoler i Trondheim: NTNU, DMMH, TLUN, BI.»*  
+At det dreier seg om **Norge**, fremgår av at *«TLUN er et universitet i Norge.»*
+TEST: 6  Ifølge den oppgitte teksten finnes følgende opplysninger om IT-hubens adresse:
+
+* **Land:** Norge
+* **By/tettsted/sted:** Trondheim
+* **Gate:** Sluppenvegen
+* **Husnummer/bygningsnummer:** 12T
+
+**Postnummer** og **leilighetsnummer/romnummer** er **ikke oppgitt** i teksten.
+
+**Hvor adressen bekreftes i teksten:**
+* At TLUN ligger i Trondheim, bekreftes i setningen: *«Universiteter og høgskoler i Trondheim: NTNU, DMMH, TLUN, BI.»*
+* At TLUNs IT-avdeling har en IT-hub, bekreftes i setningen: *«TLUN IT-avdelingen har sin IT-hub (brukerstøtte).»*
+* Gateadressen bekreftes i setningen: *«IT-hub ligger i Sluppenvegen 12T.»*
+TEST: 7  Ifølge den oppgitte teksten kan følgende uttrekkes om adressen til IT-huben:
+
+*   **Postnummer:** Ikke oppgitt i teksten
+*   **Land:** Norge
+*   **By/tettsted/sted:** Trondheim (teksten lister TLUN blant «Universiteter og høgskoler i Trondheim»)
+*   **Gate:** Sluppenvegen
+*   **Husnummer/bygningsnummer:** 12T
+*   **Leilighetsnummer/romnummer:** Ikke oppgitt i teksten
+
+**Hvor du kan bekrefte at adressen er riktig:**
+Dette bekreftes i selve teksten, der det står at «TLUN IT-avdelingen har sin IT-hub (brukerstøtte)», og videre at «IT-hub ligger i Sluppenvegen 12T.» At stedet er Trondheim, fremgår av setningen «Universiteter og høgskoler i Trondheim: NTNU, DMMH, TLUN, BI.»
+TEST: 8  Basert utelukkende på teksten er adressekomponentene for IT-huben til TLUN følgende:
+
+*   **Land:** Norge
+*   **By/tettsted/sted:** Trondheim (siden TLUN listes under universitetene i Trondheim)
+*   **Gate:** Sluppenvegen
+*   **Husnummer/bygningsnummer:** 12
+*   **Leilighetsnummer/romnummer:** T (fremgår av adressebetegnelsen «12T»)
+*   **Postnummer:** Oppgis **ikke** i teksten.
+
+Du kan bekrefte opplysningene i den oppgitte teksten gjennom følgende setninger:
+*   *«TLUN IT-avdelingen har sin IT-hub (brukerstøtte).»*
+*   *«IT-hub ligger i Sluppenvegen 12T.»*
+*   Tilhørigheten til Trondheim bekreftes av: *«Universiteter og høgskoler i Trondheim: NTNU, DMMH, TLUN, BI.»*
+TEST: 9  Basert **kun** på den medfølgende teksten er adresseopplysningene for IT-huben til TLUNs IT-avdeling som følger:
+
+| Adressedel | Verdi i teksten |
+|------------|-----------------|
+| **Postnummer** | *Ikke oppgitt i teksten* |
+| **Land** | Norge |
+| **By/tettsted/sted** | Trondheim |
+| **Gate** | Sluppenvegen |
+| **Husnummer/bygningsnummer** | 12T |
+| **Leilighetsnummer/romnummer** | *Ikke oppgitt i teksten* |
+
+### Hvor du kan bekrefte at adressen er riktig i teksten
+
+Du kan bekrefte opplysningene gjennom følgende utsagn i artikkelen:
+
+1. **At TLUN ligger i Trondheim:**  
+   *«Universiteter og høgskoler i Trondheim: NTNU, DMMH, TLUN, BI.»*
+
+2. **At TLUN har en IT-hub (brukerstøtte):**  
+   *«TLUN IT-avdelingen har sin IT-hub (brukerstøtte).»*
+
+3. **Selve gateadressen til IT-huben:**  
+   *«IT-hub ligger i Sluppenvegen 12T.»*
+
+4. **At landet er Norge:**  
+   *«TLUN er et universitet i Norge.»*
+
+
+
+
+
+### OUTPUT TEST 2 ###
+
+% for i in {0..9}; do echo -n "TEST: ${i} "; bash llm_benchmark_norsk_it_hjelp.sh http://127.0.0.1/v1/chat/completions moonshotai/Kimi-K2.6; done
+TEST: 0  Ifølge teksten er TLUN et universitet i Norge. TLUN IT-avdelingen har sin IT-hub (brukerstøtte), som ligger i **Sluppenvegen 12T**, og kan nås på telefon **+4778899500**. Du bør kontakte TLUNs IT-hub for brukerstøtte med dine tekniske problemer.
+TEST: 1  Ifølge teksten kan du ta kontakt med **TLUN IT-avdelingens IT-hub (brukerstøtte)**. 
+
+- **Adresse:** Sluppenvegen 12T  
+- **Telefon:** +4778899500  
+
+(Teksten oppgir at TLUN er et universitet i Norge, og at IT-avdelingen ved TLUN har sin brukerstøtte der.)
+TEST: 2  Ifølge teksten er TLUN et universitet i Trondheim, og «TLUN IT-avdelingen har sin IT-hub (brukerstøtte)». Teksten oppgir at «IT-hub ligger i Sluppenvegen 12T» og at «IT-hub telefon +4778899500». Du bør henvende deg dit for teknisk brukerstøtte.
+TEST: 3  Ifølge teksten er TLUN et universitet i Trondheim, og TLUN IT-avdelingen har en IT-hub (brukerstøtte). Du kan henvende deg dit for å få hjelp med tekniske problemer. IT-huben ligger i **Sluppenvegen 12T**, og telefonnummeret er **+4778899500**.
+TEST: 4  Ifølge teksten er **TLUN** et universitet i Norge, og under overskriften om universiteter og høgskoler i Trondheim nevnes blant annet **NTNU, DMMH, TLUN og BI**.
+
+Teksten opplyser videre at:
+* **TLUN IT-avdelingen har sin IT-hub (brukerstøtte).**
+* **IT-hub ligger i Sluppenvegen 12T.**
+* **IT-hub telefon: +4778899500.**
+
+Siden du er student i Trondheim, kan du ta kontakt med **TLUN IT-avdelingens IT-hub for brukerstøtte**, enten ved å ringe **+4778899500** eller ved å oppsøke dem i **Sluppenvegen 12T**.
+TEST: 5  Ifølge teksten er TLUN et universitet i Trondheim, og TLUN IT-avdelingen har sin IT-hub (brukerstøtte). IT-huben ligger i Sluppenvegen 12T, og telefonnummeret er +4778899500. Du bør kontakte dem for å få hjelp med de tekniske problemene dine.
+TEST: 6  Ifølge teksten er TLUN et universitet i Trondheim, og **TLUN IT-avdelingen har sin IT-hub (brukerstøtte)**. Du kan kontakte dem på:
+
+*   **Adresse:** Sluppenvegen 12T
+*   **Telefon:** +47 788 99 500
+TEST: 7  Ifølge teksten er TLUN et universitet i Trondheim, og TLUNs IT-avdeling har en IT-hub for brukerstøtte. Du bør kontakte denne IT-huben, som ligger i **Sluppenvegen 12T**, på telefon **+4778899500**, for å få hjelp med tekniske problemer.
+TEST: 8  Ifølge teksten er TLUN et universitet i Trondheim, og TLUN IT-avdelingen har sin IT-hub (brukerstøtte). IT-huben ligger i Sluppenvegen 12T, og telefonnummeret er +4778899500.
+TEST: 9  Basert på teksten er TLUN et universitet i Trondheim. Hvis du er student ved TLUN, skal du henvende deg til **TLUN IT-avdelingens IT-hub (brukerstøtte)**. Ifølge teksten ligger IT-huben i **Sluppenvegen 12T**, og du kan kontakte dem på telefon **+4778899500**. 
+
+For de andre lærestedene som er nevnt i Trondheim (NTNU, DMMH og BI), oppgir teksten ingen informasjon om teknisk brukerstøtte.

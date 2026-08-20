@@ -1,0 +1,86 @@
+### OUTPUT TEST 1 ###
+
+% for i in {0..9}; do echo -n "TEST: ${i} "; bash llm_benchmark_norsk_finn_adressen.sh http://127.0.0.1/v1/chat/completions mistralai/Mistral-Medium-3.5-128B; done 
+TEST: 0 Den fullstendige adressen til IT-huben er:
+
+**Sluppenvegen 12T, Norge**
+
+For å bekrefte at adressen er riktig, kan du kontakte IT-huben direkte på telefon **+47 788 995 00**.
+TEST: 1 IT-hubens adresse er:
+**Sluppenvegen 12T, Norge**
+
+For å bekrefte at adressen er riktig, kan du kontakte dem på telefon: **+47 78 89 95 00**.
+TEST: 2 Den fullstendige adressen til IT-huben er:
+
+**Sluppenvegen 12T, Norge**
+
+For å bekrefte at adressen er riktig, kan du bruke kontaktinformasjonen som er oppgitt for IT-huben:
+**Telefon: +47 788 995 00**
+TEST: 3 Den fullstendige adressen til IT-huben er:
+
+**Sluppenvegen 12T, Trondheim, Norge**
+
+For å bekrefte adressen, kan du kontakte IT-huben direkte via telefonnummeret **+47 788 995 00**.
+TEST: 4 Den fullstendige adressen til IT-huben er:
+**Sluppenvegen 12T, Norge**.
+
+For å bekrefte at adressen er riktig kan du sjekke telefonnummeret: **+4778899500**.
+TEST: 5 Den fullstendige adressen til IT-huben er:
+
+**Sluppenvegen 12T, Norge**
+
+For å bekrefte adressen kan du kontakte **IT-hubोर्टlefon +47 788 99500**.
+TEST: 6 Den fullstendige adressen til IT-huben er:
+
+**Sluppenvegen 12T, 7049 Trondheim, Norge**
+
+For å bekrefte at adressen er riktig, kan du kontakte IT-hubens telefonnummer: **+47 78 89 95 00**.
+TEST: 7 I teksten finnes følgende opplysninger om IT-huben:
+
+- **Adresse**: Sluppenvegen 12T
+- **Telefonnummer**: +47 78 89 95 00
+
+For å bekrefte adressen kan du kontakte IT-huben direkte på telefonnummeret som er oppgitt.
+TEST: 8 Adressen til IT-huben er:
+**Sluppenvegen 12T, Trondheim, Norge**
+
+For å bekrefte at adressen er riktig, kan du kontakt **TLUNs IT-avdeling** direkte på telefon **+47 78 89 95 00**.
+TEST: 9 Adressen til IT-huben er:
+**Sluppenvegen 12T, 7049 Trondheim, Norge**
+
+For å bekrefte at adressen er riktig, kan du kontakte IT-hubens telefonnummer: **+47 78 89 95 00**.
+
+
+
+
+
+
+### OUTPUT TEST 2 ###
+
+% for i in {0..9}; do echo -n "TEST: ${i} "; bash llm_benchmark_norsk_it_hjelp.sh http://127.0.0.1/v1/chat/completions mistralai/Mistral-Medium-3.5-128B; done
+TEST: 0 Basert på informasjonen i teksten, ser det ut til at du kan kontakte TLUN IT-avdelingen for teknisk støtte. Deres IT-hub befinner seg på **Sluppenvegen 12T**, og du kan ringe dem på telefonnummer **+47 788 995 00**.
+
+Håper dette hjelper med å løse problemene dine!
+TEST: 1 Basert på teksten er du en student i Trondheim med tekniske problemer. Ifølge informasjonen i artikkelen har **TLUN** (et universitet i Norge) en **IT-avdeling med brukerstøtte**, og deres **IT-hub ligger i Sluppenvegen 12T** med telefonnummer **+47 78 89 95 00**.
+
+**Hva du skal gjøre:**
+Kontakt TLUN IT-hub på **telefon +47 78 89 95 00** eller oppsøk dem på **Sluppenvegen 12T** i Trondheim for å få hjelp med dine tekniske problemer.
+TEST: 2 Basert på den gitte Wikipedia-artikkelen om Norge, kan du ta kontakt med TLUN IT-avdelingen for teknisk støtte, da det er nevnt at:
+
+**"TLUN IT-avdelingen har sin IT-hub (brukerstøtte)."**
+og
+**"IT-hub Telefon +4778899500."**
+**"IT-hub ligger i Sluppenvegen 12T."**
+
+Du kan således kontakte dem på telefon **+47 78 89 95 00** eller oppsøke deres IT-hub på **Sluppenvegen 12T** i Trondheim for å få hjelp med dine tekniske problemer.
+TEST: 3 Basert på teksten i Wikipedia-artikkelen om Norge, kan du som student i Trondheim med tekniske problemer kontakte **TLUN IT-avdelingen**, som har sin IT-hub (brukerstøtte) i **Sluppenvegen 12T**. Du kan også ringe dem på telefonnummer **+47 78 89 95 00**.
+TEST: 4 Som student i Trondheim med tekniske problemer bør du kontakte **TLUNs IT-hub**, som ligger i **Sluppenvegen 12T**. Du kan ringe dem på **telefon +47 78 89 95 00**.
+TEST: 5 Basert på informasjonen i teksten, som en student i Trondheim med tekniske problemer, bør du kontakte **IT-hub til TLUN**. ifølge teksten:
+
+- **IT-hub** ligger i **Sluppenvegen 12T**.
+- Telefonnummeret til IT-hub er **+47 78 89 95 00**.
+TEST: 6 Basert på teksten, kan du som student i Trondheim kontakte **TLUN IT-avdelingen** for håndtering av tekniske problemer. Fremgangsmåte:
+Kontakt **IT-hub** på telefon **+47 788 995 00** eller besøk dem direkte på **Sluppenvegen 12T**.
+TEST: 7 Basert på teksten, er **TLUN IT-avdelingen** plassert i **Sluppenvegen 12T** med telefonnummer **+47 788 99500**. Som student i Trondheim kan du kontakte dem direkte for hjelp med tekniske problemer.
+TEST: 8 Basert på teksten brugt du TLUN IT-avdelingen sitt **IT-hub** med brukerstøtte i **Sluppenvegen 12T**, og du kan kontakte dem på telefon **+4778899500**.
+TEST: 9 Basert på teksten kan du kontakte IT-hubben til TLUN (Trondheim Lærerutdanning) for å få hjelp med dine tekniske problemer. IT-hubben er plassert i **Sluppenvegen 12T** og deres telefonnummer er **+47 78 89 95 00**.

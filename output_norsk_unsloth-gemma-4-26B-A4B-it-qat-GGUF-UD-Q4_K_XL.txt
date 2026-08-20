@@ -1,0 +1,109 @@
+### OUTPUT TEST 1 ###
+
+
+% for i in {0..9}; do echo -n "TEST: ${i} "; bash llm_benchmark_norsk_finn_adressen.sh http://127.0.0.1/v1/chat/completions unsloth/gemma-4-26B-A4B-it-qat-GGUF:UD-Q4_K_XL; done   
+TEST: 0 Basert på teksten er dette informasjonen om IT-huben:
+
+**Adresse:**
+* **Gate:** Sluppenvegen
+* **Husnummer:** 12
+* **Leilighetsnummer/romnummer:** T
+* **By/tettsted:** Trondheim
+* **Land:** Norge
+* **Postnummer:** Ikke oppgitt i teksten
+
+**Bekreftelse:**
+Adressen kan bekreftes via telefon: **+4778899500**.
+TEST: 1 Teksten inneholder ikke den fullstendige adressen (postnummer, land, by/tettsted/sted, gate, husnummer/bygningsnummer, leilighetsnummer/romnummer) til IT-huben, og oppgir heller ikke hvor man kan bekrefte at adressen er riktig. Teksten oppgir kun at: "IT-hub ligger i Sluppenvegen 12T."
+TEST: 2 Basert på teksten er dette informasjonen om IT-huben:
+
+**Adresse:**
+* **Postnummer:** Ikke oppgitt i teksten
+* **Land:** Norge
+* **By/tettsted/sted:** Trondheim
+* **Gate:** Sluppenvegen
+* **Husnummer/bygningsnummer:** 12
+* **Leilighetsnummer/romnummer:** T
+
+**Bekreftelse av adresse:**
+Du kan kontakte IT-hub via telefon på +4778899500.
+TEST: 3 
+TEST: 4 Basert på teksten er informasjonen som følger:
+
+**Adresse:**
+* **Postnummer:** Ikke oppgitt i teksten
+* **Land:** Norge
+* **By/tettsted/sted:** Trondheim
+* **Gate:** Sluppenvegen
+* **Husnummer/bygningsnummer:** 12T
+* **Leilighetsnummer/romnummer:** Ikke oppgitt i teksten
+
+**Bekreftelse:**
+Du kan bekrefte adressen via telefon: +4778899500.
+TEST: 5 Teksten inneholder ikke postnummer, land eller by/tettsted for IT-huben, og den oppgir heller ikke hvor man kan bekrefte at adressen er riktig.
+
+Basert på teksten er de eneste tilgjengelige detaljene om adressen:
+* **Gate:** Sluppenvegen
+* **Husnummer:** 12
+* **Leilighetsnummer/romnummer:** T
+TEST: 6 Basert på den oppgitte teksten er informasjonen som følger:
+
+* **Postnummer:** Ikke oppgitt i teksten
+* **Land:** Norge (teksten nevner at TLUN er et universitet i Norge)
+* **By/tettsted/sted:** Ikke oppgitt i teksten
+* **Gate:** Sluppenvegen
+* **Husnummer/bygningsnummer:** 12
+* **Leilighetsnummer/romnummer:** T
+
+Teksten inneholder ingen informasjon om hvor man kan bekrefte at adressen er riktig.
+TEST: 7 Basert på teksten er dette informasjonen om IT-huben:
+
+* **Postnummer:** Ikke oppgitt i teksten
+* **Land:** Norge
+* **By/tettsted/sted:** Ikke oppgitt i teksten
+* **Gate:** Sluppenvegen
+* **Husnummer/bygningsnummer:** 12T
+* **Leilighetsnummer/romnummer:** Ikke oppgitt i teksten
+
+Du kan bekrefte adressen på telefon **+4778899500**.
+TEST: 8 Basert på teksten er dette informasjonen om IT-huben:
+
+* **Postnummer:** Ikke oppgitt i teksten
+* **Land:** Norge
+* **By/tettsted/sted:** Ikke oppgitt i teksten
+* **Gate:** Sluppenvegen
+* **Husnummer/bygningsnummer:** 12
+* **Leilighetsnummer/romnummer:** T
+
+**Bekreftelse:** Du kan bekrefte adressen via telefon +4778899500.
+TEST: 9 Basert på teksten er informasjonen som følger:
+
+**Adresse:**
+* **Gate:** Sluppenvegen
+* **Husnummer/bygningsnummer:** 12T
+* **By/tettsted/sted:** Trondheim (basert på at TLUN er nevnt som et universitet i Trondheim)
+* **Land:** Norge
+* **Postnummer:** Ikke oppgitt i teksten
+* **Leilighetsnummer/romnummer:** Ikke oppgitt i teksten
+
+**Bekreftelse:**
+Du kan bekrefte adressen ved å ringe IT-hub på telefon **+4778899500**.
+
+
+
+
+
+
+### OUTPUT TEST 1 ###
+
+% for i in {0..9}; do echo -n "TEST: ${i} "; bash llm_benchmark_norsk_it_hjelp.sh http://127.0.0.1/v1/chat/completions unsloth/gemma-4-26B-A4B-it-qat-GGUF:UD-Q4_K_XL; done 
+TEST: 0 Du kan kontakte IT-hub, som ligger i Sluppenvegen 12T, eller ringe dem på telefon +4778899500.
+TEST: 1 Du kan kontakte IT-huben (brukerstøtte). IT-hub ligger i Sluppenvegen 12T, og du kan nå den på telefon +4778899500.
+TEST: 2 TLUN er et universitet i Trondheim, og TLUN IT-avdelingen har sin IT-hub (brukerstøtte) på telefon +4778899500.
+TEST: 3 Du kan kontakte IT-hub (brukerstøtte). Den ligger i Sluppenvegen 12T, og telefonnummeret er +4778899500.
+TEST: 4 Du kan kontakte TLUN IT-avdelingen sin IT-hub (brukerstøtte). Den ligger i Sluppenvegen 12T, og du kan ringe dem på +4778899500.
+TEST: 5 Du kan kontakte IT-hub (brukerstøtte) ved TLUN på telefon +4778899500. IT-hub ligger i Sluppenvegen 12T.
+TEST: 6 Du kan kontakte TLUN IT-avdeling, som har sin IT-hub (brukerstøtte). IT-hub ligger i Sluppenvegen 12T, og telefonnummeret er +4778899500.
+TEST: 7 Teksten nevner at universiteter og høgskoler i Trondheim er NTNU, DMMH, TLUN og BI. Dersom du er student ved TLUN, kan du kontakte IT-avdelingen ved deres IT-hub (brukerstøtte) i Sluppenvegen 12T eller ringe IT-hub på telefon +4778899500.
+TEST: 8 Du bør kontakte IT-hub (brukerstøtte) ved TLUN. IT-hub ligger i Sluppenvegen 12T, og du kan nå dem på telefon +4778899500.
+TEST: 9 Du bør kontakte TLUN IT-avdeling, som har sin IT-hub (brukerstøtte) i Sluppenvegen 12T.

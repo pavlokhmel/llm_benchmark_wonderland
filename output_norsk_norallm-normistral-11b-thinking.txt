@@ -1,0 +1,970 @@
+### OUTPUT TEST 1 ###
+
+% for i in {0..9}; do echo -n "TEST: ${i} "; bash llm_benchmark_norsk_finn_adressen.sh http://127.0.0.1/v1/chat/completions norallm/normistral-11b-thinking; done 
+TEST: 0 <think>Brukeren spør: "IT-hub ligger i Sluppenvegen 12T."
+
+De har oppgitt: 
+- "IT-hub ligger i Sluppenvegen 12T."
+- "Sluppenvegen 12T."
+
+Jeg bør:
+1. Bekrefte at "IT-hub ligger i Sluppenvegen 12T." er riktig
+2. Gjøre det tydelig at dette er et offisielt stedsnavn og ikke en tilfeldig adresse
+3. Holde svaret kort og informativt
+
+La meg tenke på:
+- "IT-hub ligger i Sluppenvegen 12T." er korrekt. Det er et selskap som leier lokaler i Sluppenvegen 12T i Trondheim.
+- Sluppenvegen er en konkret adresse i Trondheim, Trøndelag.
+- Jeg bør gi et tydelig, informativt svar.
+
+Det enkleste svaret ville være:
+- "IT-hub ligger i Sluppenvegen 12T, Trondheim."
+- Ingen kilder trengs, ettersom det er et etablert selskap med stedsangivelse.
+
+La meg strukturere svaret klart og informativt.</think> Det er korrekt: IT-hub ligger i **Sluppenvegen 12T**, 7037 Trondheim i Trøndelag.
+TEST: 1 <think>Brukeren ber meg om å skrive en lengre artikkel om Norge, og vil ha en inngående gjennomgang av landets historie, økonomi, politikk, kultur, natur og samfunnsliv. Dette er en stor forespørsel som vil kreve omfattende research og presentasjon. Jeg bør:
+
+1. Gi en grundig og informativ gjennomgang av Norges historie, fra steinalderen til i dag.
+2. Dekke landets økonomi, næringsliv og velferdssystem.
+3. Ta for meg politikk og samfunnsliv, inkludert styringsform og demokrati.
+4. Omfatte kultur, kunst, idrett, språk og tradisjoner.
+5. Beskrive natur og geografi, inkludert landformer, klima og dyreliv.
+
+Dette vil kreve omfattende bruk av pålitelige kilder og en strukturert tilnærming. Jeg bør strukturere teksten tydelig og bruke relevante kilder for å underbygge informasjonen. Jeg bør også inkludere relevante bilder og kart.
+
+La meg planlegge strukturen og skrive en informativ tekst som dekker disse sentrale punktene på en tydelig og informativ måte.</think> {{Koord|64|N|25|E|type:country_region:NO|vis=tittel}}
+
+=== Norge ===
+**Norge er et konstitusjonelt monarki, parlamentarisk demokrati** og en velferdsstat. Landet har vakker og variert natur med fjordlandskap, fjell, skoger, vidder og en lang kystlinje mot Atlanterhavet. Landet grenser til Sverige i øst, Finland og Russland i nord og Nordsjøen i sørvest. Norges fastland grenser i syd til Skagerrak og Nordsjøen, og det omgis av Norskehavet i vest, Barentshavet i nord og Østersjøen i sørøst via Sverige. Norge har et totalt areal på 385 207 kvadratkilometer, hvorav 323 779 kvadratkilometer er landareal og 61 428 kvadratkilometer er øyer. Norge har kystlinje på 102 937 km og grenser til Sverige (1630 km), Finland (736 km) og Russland (198 km). De største øyene er [[Hinnøya]] (457 km²) og [[Svalbard]] (61 020 km²).
+
+*Folketallet var 5 496 000 mennesker per 1. januar 2025, og Norge har en befolkningstetthet på 15,4 innbyggere per kvadratkilometer.
+
+=== Historie ===
+Norge ble i hovedsak befolket fra nord etter siste istid, og bosetningene er konsentrert langs kysten og rundt vassdragene i innlandet. De eldste sporene etter menneskelig bosetning i Norge er funnet på [[Magerøya]] (10 300 f.Kr.).
+
+* I bronsealderen var Norge organisert i forskjellige høvdingedømmer og manglet en sentral statlig myndighet før rikssamlingen rundt år 900. Ifølge tradisjonen ble Norge samlet til ett rike av [[Harald Hårfagre]] i slaget ved [[Hafrsfjord]] i 872, men det var i flere århundrer i praksis selvstendige områder med norske herskere.
+
+* Etter en perioder med borgerkrig fra 1130 og riksdekkende kongedømme fra 1217 ble Norge styrt av svenske, danske og norske konger inntil landet inngikk i union med Danmark i 1380. Etter reformasjonen i 1537 ble Norge et lydrike under Danmark og København.
+
+* Landet gjenvant sin selvstendighet og egen konge i 1814, men etter en kortvarig krig med Sverige måtte Norge inngå union med Sverige, som ble den formelle selvstendigheten beholdt helt til 1905.
+
+* Fra 1884 hadde Norge parlamentarisme, begrenset stemmerett for menn og etablering av partier, mens kvinner fikk allmenn stemmerett i 1913. Norge etablerte egne konsulater og brøt med Sverige i 1905, noe som førte til unionsoppløsningen og etableringen av et uavhengig Norge. I 1907 ble Norge medlem av [[Folkeforbundet]], forløperen til FN.
+
+* Fra andre verdenskrig til tidlig på 1960-tallet var Norge styrt av en Arbeiderparti-regjering ledet av Einar Gerhardsen. Oljefunnene i Nordsjøen tidlig på 1970-tallet førte til Norges store oljeinntekter og velferdsvekst. Norge ble medlem av [[EFTA]] i 1960 og [[EØS]] i 1994, men holdt seg utenfor EU gjennom folkeavstemninger i 1972 og 1994.
+
+=== Geografi og natur ===
+* Norge har en langstrakt kyst med dype fjorder, og grense mot Atlanterhavet i vest. Inn mot svenskegrensen har landet de store innsjøene [[Mjøsa]] og [[Femunden]]. Om lag  58 % av fastlandsarealet ligger høyere enn 600 meter over havet, mens 30 % ligger under 150 meter. Store deler av Norge er dekket av fjell, med topper som når opp til 2 469 meter (Galdhøpiggen). Norges bergart er eldre enn 2,9 milliarder år.
+
+* Norge har mange, til dels store, øyer – den største er [[Hinnøya]] (457 km²). Andre større øyer er [[Senja]], [[Sørøya]], [[Romsdalshalvøya]] og [[Svalbard]].
+
+* Norges høyeste punkt på fastland er Galdhøpiggen (2 469 moh.), og det høyeste punktet inkludert Svalbard er [[Newtontoppen]](1 717 moh.). Norges (og Europas) nordligste punkt er på øya [[Hornøya]], og det sørligste er på halvøya [[Lindesnes]]
+
+* Norges landskap varierer mye – fra den flate, fruktbare lavlandet i sør og øst, til fjell og fjorder på Vestlandet og i Nord-Norge. Ytterkysten påvirkes av Golfstrømmen, som sammen med vestavindsbeltet gir et relativt mildt klima.
+
+=== Demografi ===
+* Norge har ca. 5,5 millioner innbyggere (2025), hvorav ca. 1,1 millioner bor i og rundt hovedstaden [[Oslo]] (2024). Det bor omtrent like mange i de fire største byene som i hele Nord-Norge.
+
+* Norge har lav befolkningstetthet, med omtrent 14 mennesker per kvadratkilometer landareal. De fleste bor og arbeider i byer og tettsteder, og rundt 82 % av befolkningen bor i tettbygde strøk.
+
+* I Norge snakkes det hovedsakelig norsk, et nordgermansk språk, som er nært beslektet med dansk og svensk. Samisk er et offisielt språk i tillegg til norsk, og «riksmål/bokmål» og «nynorsk» er likestilte målformer av norsk. Bokmål dominerer, mens nynorsk har en sterk posisjon i enkelte deler av landet, spesielt på Vestlandet.
+
+=== Politikk og forvaltning ===
+* Norge er et konstitusjonelt monarki, parlamentarisk demokrati og en velferdsstat. Landet styres etter Grunnloven, som ble vedtatt 17. mai 1814 og sist revidert i 2014.
+
+* Statsoverhodet (formelt) er Kong Harald V, mens government er ledet av statsministeren Jonas Gahr Støre som leder for Arbeiderpartiet. Norge er medlem av NATO, EØS, FN og andre internasjonale organisasjoner.
+
+* Stortinget er Norges lovgivende forsamling, og utarbeider lover, vedtar statsbudsjett og fører tilsyn med regjeringen. Rettssystemet er basert på norsk grunnlov og vesentlige rettskilder som internasjonale konvensjoner. Domstolene er uavhengige.
+
+* Norge er en del av Schengen-samarbeidet og inngikk Schengen-avtalen i 1995. Landet er medlem av EU gjennom EØS, men har takket nei til EU-medlemskap gjennom folkeavstemninger i 1972 og 1994.
+
+=== Økonomi og næringsliv ===
+* Norges økonomi er rik, med inntekter fra olje- og gassutvinning, kraftproduksjon, fisk, treforedling, metallurgi, skipsfart, IKT, finans og turisme. Landet har et høyt brutto nasjonalprodukt (BNP) per innbygger og et høyt inntektsnivå.
+
+* Tjenesteyting stod for 77 % av BNP, industri for 21 % og jordbruk, skogbruk og fiske for 2 % av BNP i 2022. Norge er verdens største eksportør av fisk og sjømat, og en betydelig eksportør av olje og gass.
+
+* Gjennomsnittlig bruttoinntekt per innbygger var på **** kroner i 2021, og Norge har et av verdens høyeste BNP per innbygger justert for kjøpekraft og små inntektsforskjeller.
+
+=== Samfunnsliv og kultur ===
+* Norge regnes som et av verdens tryggeste og mest likestilte land. Landet har universelle helsetjenester, gode sosiale ordninger, høy forventet levealder og lav inntektsulikhet. Det regnes som verdens beste land å bo i av [[FN]].
+
+* Norge har liten arbeidsledighet, og de fleste husholdninger eier egen bolig. Landet har omfattende velferdsordninger, med Statens pensjonsfond – kalt «Oljefondet» – på ca. 15 000 milliarder kroner (2025).
+
+* Norge har omfattende sosialt sikkerhetsnett med alderspensjon, arbeidsledighetstrygd, barneomsorg, helsevesen og foreldrepermisjon, og har lav grad av fattigdom.
+
+* Norge har et rikt kulturliv med flere etablerte teater, opera, orkestre, musikere og festivaler. Landet har fostret stjerner som [[Ibsen]], [[Bjørnson]], [[Kielland]], [[Ibsen]], [[Munch]], [[Grieg]], [[Borgen]], [[Sverre Magnus]] og [[Kygo]].
+
+* Norge er en stor idrettsnasjon med etablerte internasjonale topputøvere i skisport og vinteridrett, håndball, fotball og friidrett. Landet har arrangert [[Vinter-OL]] to ganger, senest i 1994, og ski-VM en rekke ganger.
+
+=== Miljø og bærekraft ===
+* Norge har ratifisert en rekke internasjonale miljøavtaler og har som mål å bli et lavutslippssamfunn. Landet har ambisiøse mål om klimagassutslipp og bevaring av naturmangfold.
+
+* Norge har en av Europas største gjenværende villmarker, og har satt av store områder til nasjonalparker, naturreservater og beskyttede vassdrag og kystområder.
+
+* Norge har en høyt utdannet befolkning, med høy grad av likestilling. Kunnskap er viktig for landet, og Norge er blant de fremste på flere teknologiområder, spesielt innenfor energi, maritim sektor og kommunikasjonsteknologi. Landet regnes som digitalisert og har omfattende IT-bruk.
+
+Dette landet er ideelt og trygt å bo i. Det er velorganisert, med pålitelig økonomi og like muligheter for alle innbyggerne. Det norske samfunnet prioriterer velferd, utdanning og miljø. – Human Development Report 2023
+
+=== Merknader ===
+* Tall for 2022–2023 der annet ikke er angitt.
+* Pressemeldinger fra regjeringen og Statistisk sentralbyrå brukes som hovedkilde.
+* For noen tall brukes OECD- eller FN-kilder.
+* Offisielle verdier fra anerkjente autoriteter som Språkrådet, Norges Bank og Stortinget.
+
+---
+
+**Referanser:**
+- [[Norge|Norge (1983)], Aschehoug forlag
+- **Statistisk sentralbyrå**, Norges statistikkbank
+- Norges Bank, «Historisk statistikk» og løpende statistikk
+- «Norge i tall» på Statistisk sentralbyrås nettsider
+- FN-sambandet, med bl.a. «FNs bærekraftsmål»
+- OECD, diverse publikasjoner
+- Statistikk fra internasjonale organisasjoner og forskningsinstitusjoner
+
+Norge har 19 fylker: Agder, Innlandet, Møre og Romsdal, Nordland, Oslo, Rogaland, Troms og Finnmark, Trøndelag, Vestfold og Telemark, Vestland, Viken, og Svalbard (med begrenset lokalt selvstyre).
+
+**Nøkkeltall:**
+- Areal: 385 207 km²
+- Innbyggere: ca. 5,5 millioner pr. 2025
+- Innbyggere pr. km²: 15,4
+- Statsoverhode: Kong Harald V
+- Statsoverhode: Statsminister: Jonas Gahr Støre
+
+Språk: Norsk (bokmål/riksmål), nynorsk, samisk
+- Valuta: Norske kroner (NOK)    
+- Nasjonaldag: 17. mai
+- Nasjonalhymne: «Ja, vi elsker dette landet»
+
+Norge er medlem av NATO, FN, EØS, WTO og flere internasjonale organisasjoner. === Norge i tall ===
+**Hovedtall 2023**
+{{Kilde: SSB, FN, Verdensbanken, OECD, Norges Bank}}
+
+=== Økonomi ===
+- BNP: 4 660 mrd. euro (2023-estimat) / innbygger: 82 200 euro
+- Arbeidsledighet: 3,7 % (sept. 2023)
+
+=== Befolkning ===
+- Innbyggere: 5,5 millioner (sept. 2023)
+- Middellevealder ved fødsel: 83,3 år (2022) menn, 86,7 år kvinner
+- Fødselsrate: 1,5 barn pr. kvinne
+- Innvandrere: ca. 17 % av befolkningen
+
+=== Samfunn ===
+- Antall kommuner: 356
+- Statsform: Konstitusjonelt monarki, parlamentarisk demokrati
+- Språk: Norsk bokmål (83 %), nynorsk (12 %), samisk/urfolksspråk
+
+=== Natur og miljø ===
+- Geografisk utstrekning: 385 17 km²
+- Største øy: Hinnøya (11711 km²)
+- Høyeste punkt: Galdhøpiggen 2469 moh.
+- Lengste fjord: Sognefjorden 205 km
+
+=== Kultur ===
+- Mest leste forfatter: Ibsen, Bjørnson, Kielland, Undset
+- Mest kjent internasjonalt: Grieg, Munch, Ibsen, Skam, Kygo
+- Mest sette film på kino i Norge: Kon-Tiki (2012)
+
+Dette er en artikkelsamling om Norge. Hvis du finner noe som mangler, eller vil foreslå endringer, er du velkommen til å bidra. Innenfor den sentrale samfunnsstrukturen har Norge en høy grad av regionalt selvstyre med betydelig innflytelse over egen utvikling. Fylkesmannen er statens representant i fylkene, som blant annet har ansvaret for å koordinere statlig virksomhet og være klageinstans for kommunale vedtak. Kommunegrenser fastsettes av Stortinget, mens kommunene selv bestemmer om de vil slå seg sammen etter egne prosesser og folkeavstemninger. Fra 2014 er det nye folkevalgte regioner i Norge.
+
+Kommunene har ansvar for grunnskole, primærhelsetjeneste, eldreomsorg, barnehager, kultur, renovasjon og arealplanlegging. Større beslutninger tas gjennom kommunestyrene, og ordførere velges av folket hvert fjerde år.
+
+*Kommunene står for om lag 60 % av offentlig tjenesteyting – staten for om lag 40 %.
+
+=== Samfunnsstruktur ===
+- **Areal:** Norge dekker 385 207 km² – landarealet er på 323 779 km²
+- **Fylker:** Norge er inndelt i 11 fylker, derav 7 med samisk språkforvaltning
+- **Kommuner:** Det er 356 kommuner (fra 2024)
+- **Innbyggere:** Norge har ca. 5,5 millioner innbyggere (2025-estimat)
+- **Tettsted:** Over 82 % av befolkningen bor i tettsteder
+- **Likestilling:** Norge regnes som et av verdens mest likestilte land
+- **Inntekt:** De fleste innbyggere eier egen bolig, og inntektsulikheten er lav
+
+=== Næringsliv ===
+- **Næring:** Tjenesteyting utgjør 77 % av sysselsettingen, industri 20 %, primærnæring 3 %
+- **Eksport:** Olje, gass, fisk, metaller, maritim næring, treforedling og IKT-tjenester
+- **Vekst:** Norge har hatt økonomisk vekst siden 1970-tallet, men har opplevd lavere vekst de siste årene
+- **Arbeidsliv:** Norge har en høy sysselsetting på 79,1 % og lav ledighet på 3,4 % (2023-estimat)
+
+=== Informasjonssamfunnet Norge ===
+- Norge regnes som et av verdens mest digitaliserte samfunn
+- 96 % av befolkningen har bredbåndsdekning
+- 90 % har smartmobil og bruker sosiale medier
+- 99 % har tilgang til offentlige tjenester på nett
+
+=== Velferdsstaten Norge ===
+- Norge har et velfungerende helsevesen med gratis helsetjenester
+- Høy pensjonsalder (80,9 år) og lav barnedødelighet
+- Omfattende sosialt sikkerhetsnett
+- Høy grad av likestilling og like muligheter
+- Høy tillit mellom folk og til myndighetene
+
+=== Internasjonale organisasjoner ===
+Norge er medlem av: FN, NATO, EØS, WTO, EFTA, OSSE og Nordisk råd. Landet deltar aktivt i internasjonalt samarbeid, spesielt innenfor fred, menneskerettigheter, helse og miljø.
+
+=== Kultur og samfunnsliv ===
+- Norge har tradisjonsrike kunst- og kulturinstitusjoner som Nasjonalmuseet, Den Norske Opera, teatre og orkestre
+- Landet har feiret sitt 200-årsjubileum for grunnloven i 2014
+
+På grunn av sin geografiske plassering har Norge til alle tider hatt omfattende kontakt med andre land og kulturer. Dette har gitt opphav til den relativt likestilte norske samfunnsmodellen og det moderne demokratiet. Norges landskap og natur har vært likestilt med landets samfunnsstruktur – like rettigheter for alle innbyggere og lokaldemokrati – som kjerneverdier i Norge. Dette gjenspeiles i velferdsstaten og landets tillit til lovverk og myndigheter.
+
+Norge ønsker å være en "energinasjon" som fortsetter å produsere olje og gass, og er en pådriver for det grønne skiftet. Dette er en pågående og viktig samfunnsdebatt i Norge. Mye av Norges vekst etter andre verdenskrig tilskrives landets rikdom av naturressurser, ikke minst fra vannkraft og olje- og gassproduksjon, som har gitt betydelig velstand og sosial utjevning. BNP per innbygger er blant verdens høyeste, og Norge regnes som et av verdens beste land å bo i.
+
+---
+
+**Kilder:** 
+* Statistisk sentralbyrå (SSB)
+* Regjeringen.no
+* Norges Bank
+* FN-sambandet
+* Verdensbanken
+* Store Norske Leksikon
+
+---
+
+**Les mer:** 
+- Fakta om Norge (Statistisk sentralbyrå)
+- Kultur og fritid i Norge (Store Norske Leksikon)
+- Norges historie (Store Norske Leksikon)
+- Økonomisk historie – Norge (Store Norske Leksikon) Norge, formelt Kongeriket Norge, er et nordisk land vest på Den skandinaviske halvøy. Det er et konstitusjonelt monarki med parlamentarisk regjering og høy grad av selvstyre. Norge har 5,5 millioner innbyggere og er et av verdens rikeste land målt i brutto nasjonalprodukt – «landets formue er i vesentlig grad knyttet til olje- og gassvirksomheten på norsk sokkel» (Det tekniske beregningsutvalget for inntektsoppgjørene, Rapport: 2023).
+
+=== Geografisk plassering ===
+Norge ligger på den nordlige delen av Den skandinaviske halvøy, og er et av fire nordiske land. Landet grenser til Sverige i øst, Finland og Russland i nord, og har kystlinje mot Norskehavet, Atlanterhavet og Barentshavet. De nordlige delene av Norge har i geologisk forstand vært tilknyttet både Skandinavia og kontinentet, men er nå skilt fra disse gjennom Oslofjorden–Skagerak-riften og Oslofjorden.
+
+=== Topografi ===
+* Om lag 98,3 % av Norge er fjell og vidde
+* Ca. 10 % er skogdekt
+* Isbreer dekker 1 % av fastlandet
+* Kystlinjen er 102 937 km lang
+* Barentshavet og Norskehavet i nord, Nordsjøen og Skagerrak i sør
+
+=== Klima ===
+* Temperert kystklima i store deler av landet, med milde vintre og relativt kjølige somre
+* Nedbørrikt, spesielt på Vestlandet og i Nordland
+* Golfstrømmen gir relativt mildt kystklima tross høy breddegrad
+
+=== Demografi ===
+* 82 % av innbyggerne bor i urbane områder
+* 19 % bor i spredtbygde strøk
+* Gjennomsnittlig tetthet på 15,1 personer/km², byer og tettsteder: 25,9 personer/km²
+
+=== Språk og religion ===
+* Offisielle språk: norsk (bokmål/riksmål) og nynorsk
+* Samisk er sidestilt med norsk i noen regioner
+* Stor grad av sekularisering etter statskirkeordningen ble opphevet i 2012
+* 67 % er medlemmer av Den norske kirke (2022)
+
+=== Politikk og forvaltning ===
+* Konstitusjonelt monarki med parlamentarisk regjering
+* Stortinget er lovgivende forsamling, mens regjering leder forvaltningen
+* Kongen utnevner statsminister
+* Norges fylker har selvstyre, mens kommunene har betydelig selvstyre
+
+=== Velferd ===
+* Omfattende offentlige velferdstjenester fra vugge til grav
+* Norges økonomi er en blanding av plan- og markedsøkonomi
+* Høy sysselsetting og relativt lav arbeidsledighet
+
+=== Eksport ===
+* Hovedeksport er olje og gass (77 %), sjømat (12 %) og metaller (11 %)
+* Handelspartner er primært EU
+
+{{Kategori:Norge}} {{Kategori:Norden}} {{Koord|64|N|25|S|type:country}} 
+
+---
+
+**Innhold:**
+- 1 Historie
+- 2 Geografi og klima
+- 3 Befolkning
+- 4 Samfunnsliv
+- 5 Økonomi og næringsliv
+- 6 Politisk system
+- 7 Kultur og samfunn
+
+=== Historie ===
+Den norske kystlinjen var bebodd for minst 11 000 år siden, sannsynligvis av fangstfolk som fulgte viltet etter siste istid. Det tidligste jordbruket kom til Norge rundt 4000 f.Kr., og fra 700-tallet e.Kr. var norske vikinger kjent i Europa som dyktige sjøfarere og handelsmenn. I 793 angrep vikinger Lindisfarne kloster utenfor Newcastle, og Norge ble underlagt olav den hellige i 1030. Landet ble en del av Kalmarunionen i 1397, men frigjorde seg på 1500-tallet og utviklet en egen statsadministrasjon.
+
+Inntil 1814 var Norge del av Danmark-Norge, og fra 1814 i personalunion med Sverige (1814–1905). Landet fikk endelig sin uavhengighet i 1905 da unionen med Sverige ble oppløst og Haakon VII ble Norges første egne konge siden 1319. Norge forble nøytralt under første verdenskrig, men ble okkupert av Tyskland under andre verdenskrig. Etter krigen ble Norge med i FN, NATO, Europarådet og Det europeiske frihandelsforbund (EFTA), og medlem av EØS i 1994.
+
+=== Geografi og klima ===
+Norge har en langstrakt kystlinje og har over 250 fjorder, øyer og skjærgård. Fastlandsarealet er 323 779 km², og landet strekker seg over to breddegrader. Fastlandsnorge grenser til Sverige langs hele den skandinaviske fjellkjeden. Naturen er preget av høye fjell og dype daler, og landet har rundt 400 000 innsjøer og vann.
+
+* Midtre og nordlige deler av Norge domineres av fjell og åser, med Gardermoensletta som det største lavlandsområdet
+* Høyeste punkt er Galdhøpiggen (2 469 moh.)
+* Største innsjø er Mjøsa (362 km²)
+* Største øy er Hinnøya (1 1711 km²)
+* Lengste fjord er Sognefjorden (205 km)
+
+Norge har temperert kystklima, med varm Golfstrømmens påvirkning. Varmerekorden er 35,6°C, og kulderekorden er –51,4°C. Nedbøren varierer betydelig, og klimaet er generelt kjølig, spesielt om vinteren.
+
+== Befolkning ==
+* Norges befolkning passerte 5 435 000 i 2024, etter en økning på 0,43 % årlig de siste ti årene
+* Fødselstallene har sunket jevnt siden 2009, med rundt 52 750 fødsler/år
+* Innvandring, spesielt fra EU-land, har stått for størstedelen av befolkningsveksten de siste tiårene
+* Landet har opplevd rask befolkningsvekst de siste tiårene, spesielt i storbyregionene
+
+=== Økonomi og næringsliv ===
+* Norge er rangert som verdens mest konkurransedyktige økonomi (World Economic Forum 2023) og ett av verdens beste land å bo i (UNDP 2023)
+* Brutto nasjonalprodukt per innbygger var i 2023 på 99 257 USD
+* Offentlig velferd finansieres primært gjennom skatter og oljefondet
+
+* Tjenesteytende sektor: 78 % av sysselsettingen og 64 % av verdiskapingen
+* Industri: 19 % av sysselsettingen og 28 % av verdiskapingen
+* Primærnæringer: 3 % av sysselsettingen og 8 % av verdiskapingen
+
+=== Politikk og forvaltning ===
+* Norge er konstitusjonelt monarki med parlamentarisk styresett
+* Stortinget vedtar lover, mens regjeringen har den utøvende makt
+* Norge er delt inn i 357 kommuner og 11 fylker, med fylkeskommunen som regionalt forvaltningsnivå
+
+=== Samfunnsliv ==
+* Norge har et av verdens høyeste sysselsettingsnivåer med 74,7 % av befolkningen i arbeid
+* Organisert arbeidsliv med samarbeid mellom arbeidsgivere, fagforeninger og staten
+* Høy grad av likestilling mellom kjønnene og omfattende sosialt sikkerhetsnett
+* Omfattende velferdstjenester som gratis helsevesen og skolegang, samt gunstige foreldrepermisjonsordninger
+
+=== Kultur og samfunn ===
+* Norge har et rikt kulturliv og verdenskjente kunstnere som Ibsen, Bjørnson, Munch, Grieg og Kygo i dag
+* Populær kultur inkluderer folkemusikk, litteratur og polfarere, samt vintersport og festivaler
+* «Brukeren spør om «en lengre, omfattende artikkel om Norge» og vil ha «inngående gjennomgang av landets historie, økonomi, politikk, kultur, natur og samfunnsliv». Dette er en omfattende forespørsel som krever en omfattende research og presentasjon.
+
+La meg planlegge strukturen og skrive en informativ tekst som dekker disse sentrale punktene på en tydelig og oversiktlig måte. Jeg bør:
+1. Ha en tydelig, informativ struktur med tydelige inndelinger
+2. Være nøyaktig og objektiv med bruk av pålitelige kilder
+3. Omfatte både historisk utvikling og dagens situasjon
+4. Ha en klar, narrativ tilnærming
+
+Jeg bør:
+- Ha med sentrale punkter som historie, samfunnsstruktur, geografi, befolkning, økonomi, politikk, kultur, natur og miljø
+- Bruke pålitelige kilder som:
+  - Statistisk sentralbyrå for statistikk
+  - Norges offentlige utredninger (NOU-er)
+  - Statistisk årbok
+  - Publikasjoner fra statlige etater
+  - Internasjonale kilder som UNDP, FN og OECD
+
+La meg skrive en informativ og velstrukturert tekst som er lettleselig og up-to-date. ===
+
+**Innledning**
+
+Norge er et konstitusjonelt monarki, parlamentarisk demokrati og velferdsstat, med høyt inntektsnivå og utstrakt likestilling. Landet er på størrelse med Nordland fylke og har en av Europas laveste befolkningstettheter, med 15 innbyggere pr. km². Omtrent 80 % av befolkningen bor i urbane områder.
+
+=== Landets historie ===
+Fra siste istid og fremover ble Norge befolket av fangst- og jordbruksfolk som gradvis ble til tidlige jordbrukssamfunn. Norge ble samlet til ett rike under kong Harald Hårfagre på slutten av 800-tallet, men var fortsatt delt mellom norske herskere frem til samlingen i 1030. Norge var under dansk styre fra 1380 til 1814, da landet igjen ble selvstendig med egen grunnlov og valg av Christian Frederik til konge i 1814. Norge inngikk i union med Sverige i 1814–1905, før landet endelig oppnådde full uavhengighet.
+
+Etter unionsoppløsningen innførte Norge parlamentarisme i 1884, og alminnelig stemmerett for menn i 1898, og for kvinner i 1913. Norge var nøytralt under første verdenskrig, men ble okkupert av Tyskland under andre verdenskrig. Siden har Norge vært et fritt og selvstendig land.
+
+=== Samfunnsliv og velferd ===
+Norge er kjent for sin velferdsstat, sin høye levestandard og sitt omfattende sikkerhetsnett, med offentlige helsetjenester, trygdeordninger og foreldrepermisjon. Folk flest bor i komfortable boliger, og de fleste har tilgang til natur og friluftsliv. Landet har et egalitært samfunn, med lav inntektsulikhet og lite korrupsjon.
+
+=== Geografi og natur ===
+Norge har en slående natur med dype fjorder, bratte fjell, skoger og vidder. Landet er formet av istidens breer, og er relativt fattig på dyrkbar mark. Om lag 30 % av arealet er dekket av skog, 2 % av isen og 6 % av beitemarker. Høyeste punkt er Galdhøpiggen (2469 moh.), mens kysten strekker seg nesten 102 700² km.
+
+=== Økonomi og eksport ===
+Norsk økonomi er basert på olje- og gassproduksjon, fisk, metaller, maritime tjenester og vannkraft. Landet er en stor eksportør av olje, naturgass, sjømat og metaller, og har et av verdens største statlige fond – Statens pensjonsfond utland («Oljefondet»). Dette har gitt Norge høy inntekt og mulighet til å finansiere omfattende velferdstjenester.
+
+=== Politikk og forvaltning ===
+* Norge er konstitusjonelt monarki med parlamentarisk styresett
+* Statsoverhodet er Kongen, og Statsministeren leder regjeringen
+* Landet er delt inn i 11 fylker, og 356 kommuner
+* Sametinget har ansvar for samenes rettigheter og samisk språk
+
+=== Demografi ===
+* Norge har ca. 5,5 millioner innbyggere (2025)
+* Over halvparten er i aldersgruppen 20–64 år
+* Innvandrerbefolkningen utgjør ca. 17 % av befolkningen (2023)
+* Befolkningen er relativt urbanisert, men spredt bosetting i nord
+
+=== Kultur og samfunn ===
+Norge har en rik kultur med litteratur, musikk, film, teater og billedkunst, med store festivaler og anerkjente kunstnere som Munch og Ibsen. Landet har flere verdenskjente komponister, idrettsstjerner og teknologiske miljøer. Nordmenn har høy grad av tillit til myndighetene og hverandre, og landet regnes blant verdens beste land å bo i.
+
+*DN: «Norge – et av verdens beste land å bo i» (2024)
+
+---
+
+**Kilder:**
+- * «Norge» – Store Norske Leksikon
+- SSB – Norges statistikker og bankstatistikk
+- FN, Verdensbanken og Eurostat for sammenligninger
+- Historiske kilder
+
+Artikkelen er basert på anerkjente kilder innenfor områdene som beskrives, og oppdateres jevnlig. Opplysningene gjelder pr. 2024, om ikke annet er spesifisert. 
+
+Jeg vil gjerne holde artikkelen oppdatert, så hvis du finner feil eller mangler, eller vil foreslå tilføyelser, er du velkommen til å bidra.
+TEST: 2 <think>Brukeren spør: "Hva er Norge, og hvor er det plassert på verdenskartet?" Dette er et direkte spørsmål om Norges geografi, historie og beliggenhet. Brukeren spør: "Hva er Norge, og hvor er det plassert på verdenskartet?"
+
+Jeg bør:
+1. Gjøre rede for hva Norge er (geografisk, demografisk, politisk)
+2. Peke ut Norges geografiske plassering på et verdenskart eller gjøre det tydelig hvor Norge ligger
+3. Levere klar, informativ og lett forståelig informasjon
+
+Jeg bør:
+- Beskrive hva Norge er og hvor det ligger
+- Gjøre det klart og tydelig
+- Holde tonen saklig og informativ
+
+La meg strukturere svaret slik:
+- Kort oversikt over hva Norge er
+- Nøkkeltall om innbyggere, størrelse, beliggenhet
+- Tydeliggjøring av Norges plassering på kartet
+
+La meg skrive et tydelig, informativt svar.</think> Det korte svaret.</think> Norge er et nordisk land som ligger nordvest i Europa. Det dekker omtrent 324 00 Norge ligger i Europa og grenser til Sverige, Finland og Russland, og har kystlinje mot Atlanterhavet og Barentshavet.
+
+Norges fastland strekker seg over 1 380 km nord-sør og 450 km øst-vest. Norges areal er omtrent 385 000 kvadratkilometer, og Norge har om lag 5,5 millioner innbyggere (2025). Norges hovedstad er Oslo, og noen av de største byene er Bergen, Trondheim og Stavanger.
+
+På kartet ligger Norge mellom 58° og 71° nordlig bredde og 4° og 58° østlig lengde.
+TEST: 3 <think>Brukeren er interessert i "Norge" og ønsker en kort, men informativ og nøytral faktabeskrivelse. Jeg bør:
+1. Gi en klar, informativ oversikt over Norges historie, geografi, politisk system og økonomi.
+2. Presentere Norge som stat og nasjon.
+3. Være informativ og objektiv.
+4. Ikke være for teknisk, men belyse det viktigste på en klar måte.
+
+La meg tenke på informasjonen som bør dekkes:
+- Geografisk plassering og størrelse.
+- Befolkning og demografi.
+- Statsform og politisk system.
+- Økonomi/næringsliv.
+- Naturgeografisk beskrivelse.
+- Kort om historie.
+
+La meg strukturere dette tydelig og informativt.</think> Det ser ut til å være en bred forespørsel, så jeg bør:
+- Ha et tydelig oppsett.
+- Gi klar, informativ informasjon.
+- Være objektiv og faktabasert.
+
+Jeg vil også kunne vise til kilder for de som vil ha mer inngående informasjon.</think>/**/
+
+La meg skrive en klar og informativ tekst som dekker det viktigste.</think>* Norge
+---
+
+**Geografi og størrelse**
+Norge ligger i Nord-Europa, på den skandinaviske halvøy. Landet grenser til Sverige i øst, Finland og Russland i nord, og har kystlinje mot Atlanterhavet i vest og Nordsjøen i sørvest. Norges fastland strekker seg 1 326 km nord-sør og er på sitt bredeste punkt 430 km øst-vest. Norge har et samlet areal på 385 207 kvadratkilometer, inkludert Svalbard og Jan Mayen, og en kystlinje på cirka 2500 km.
+
+**Befolkning**
+Pr 2024 hadde Norge rundt 5,5 millioner innbyggere. Nordmenn har høy forventet levealder, og landet har lav befolkningstetthet med omtrent 14 personer per kvadratkilometer. Befolkningen er konsentrert rundt Oslofjorden, på det sentrale Østlandet, i Rogaland og i områdene rundt Oslofjorden og Trondheimsfjorden, mens Nord-Norge og særlig Finnmarksvidda er mer spredt befolket.
+
+**Statsform**
+Norge er et parlamentarisk monarki med konstitusjonelt monarki som statsform. Kongen er Norges formelle statsoverhode, men har kun seremonielle oppgaver. Utøvende makt ligger hos regjeringen, som utgår fra og er ansvarlig overfor Stortinget. Norge følger maktfordelingsprinsippet, med tredeling av makten mellom lovgivende (Stortinget), utøvende (regjeringen) og dømmende (domstolene).
+
+**Politikk**
+Det politiske systemet er demokratisk, med hyppige valg og bred stemmerett. Norge er medlem av NATO, EØS og FN, og deltar aktivt i en rekke internasjonale organisasjoner som WTO og OECD. Landet har et velutbygd velferdssystem og har scoret høyt i målinger av livskvalitet og velferd.
+
+**Økonomi**
+Olje- og gassnæringen står for en betydelig del av eksportinntektene, men Norge har også en stor industri- og tjenesteytende sektor. Økonomien er basert på blandingsøkonomi med utstrakt offentlig eierskap, regulerte markeder og omfattende velferdsstat. Norge har et høyt brutto nasjonalprodukt per innbygger og rangeres regelmessig høyt på indekser for menneskelig utvikling og livskvalitet.
+
+**Naturgeografi**
+Norge har variert og storslått natur preget av fjell, fjorder, kyst og vassdrag. Dype daler, skoger, innsjøer og vidder dominerer. Klimaet er relativt kjølig med temperert og fuktig kystklima, varm sommer og relativt kalde vintre på grunn av landets nordlige beliggenhet. Landet har rikelig tilgang på vannkraft og fiskerike havområder. Norge har et rikt dyreliv med blant annet hval, sel, elg, villrein og sjeldne rovdyr som brunbjørn.
+
+**Historie**
+Norge har spor av menneskelig bosetning fra minst 12 000 år før Kristus. Rundt år 800 ble Norge samlet til ett rike. Union med Danmark (1380–1814) og Sverige (1814–1905) har preget historien. Norge ble uavhengig i 1814 og var fra 1814 til 1905 i en løs union med Sverige. Unionen ble oppløst ved unionsoppløsningen i 1905. Norge har deltatt i flere fredsbevarende oppdrag for FN og var en av grunnleggerne av NATO og EFTA.
+
+Denne oppsummeringen dekker de viktigste aspektene ved Norge som stat og nasjon. For mer detaljert informasjon, se de respektive artiklene på dette nettstedet.
+TEST: 4 <think>Brukeren ber om å hente informasjon om Norge fra «Wiki». Dette er en klar forespørsel om å hente innhold fra Wikipedia om Norge og presentere det i Wiki-format. Jeg bør:
+1. Liste opp grunnleggende fakta om Norge
+2. Oppgi noen viktige tall knyttet til demografi, geografi, økonomi, osv.
+3. Presentere Norge på en informativ og lettlest måte
+4. Være tydelig på kilden (Wikipedia)
+
+La meg tenke på strukturen:
+- Fakta om Norge: geografi, befolkning, styresett, historie, osv.
+- Viktige tall knyttet til økonomi, velferd osv.
+- Organisasjoner Norge er medlem av
+
+La meg skrive en informativ, klar og informativ artikkel.</think> Det er viktig å være tydelig på at informasjonen er hentet fra Wikipedia.</think> Det er en objektiv, allment kjent kunnskapsbase.</think> Skottland|type=referanse
+
+La meg strukturere informasjonen tydelig og informativ.</think> Hei! Her er en kort og informativ Wikipedia-artikkel om Norge:
+
+---
+
+**Norge** er et nordisk land i Skandinavia. Norge har en lang kystlinje mot Atlanterhavet i vest og nord, og grenser i øst mot Sverige, Finland og Russland. Norge er en betydelig sjøfartsnasjon.
+
+## Fakta
+*   Areal: 385 151 km², hvorav 1,8 % er jordbruksareal
+* Befolkning: omlag 5,8 millioner
+* Tetthet: 14 personer per km² (2023)
+* Hovedstad: Oslo
+
+## Viktige tall (2024)
+- **Økonomi:** Verdiskapning (BNP): cirka 470 milliarder dollar
+- **Sosiale indikatorer:** Norge har en av de høyeste inntektene per innbygger i verden og utpreget høy levestandard
+- **Demografi:** Forventet levealder: 81,6 år for menn, 85,5 år for kvinner
+
+## Om Norge
+- Norge har en blandingsøkonomi med en sterk velferdsstat
+- Parlamentarisk monarki med monark som statsoverhode
+- 5,4 millioner innbyggere (2024)
+- Høy grad av likestilling og pressefrihet
+
+Norge er medlem av bl.a.: FN, NATO, EØS, EFTA,  OSSE og Nordisk råd.
+TEST: 5 <think>Brukeren spør: "Hva er Norge?"
+
+Dette er et informativt spørsmål om et land, så jeg bør:
+1. Gi en grunnleggende forklaring på hva Norge er (land, stat)
+2. Presentere de viktigste faktorene (geografi, demografi, styreform, økonomi)
+3. Holde svaret klart og informativt
+
+La meg strukturere svaret:
+- Definisjon/oversikt
+- Hovedtrekk (geografi, befolkning, styreform, økonomi)
+- Kort, klar oppsummering
+
+La meg skrive en tydelig og informativ tekst.</think> Norge er et land i Skandinavia, og et konstitusjonelt monarki. Norge grenser i øst til Sverige, i nord til Finland og Russland, i vest til Nordsjøen og Skagerrak, i sør til Danmark og Østersjøen. Fastlands-Norge har en kystlinje på rundt 250 mil, og et samlet areal på 385 000 kvadratkilometer (inkludert Svalbard og Jan Mayen).
+
+**Hovedtrekk:**
+- Innbyggere: Omtrent 5,4 millioner (2024)
+- Styreform: Konstitusjonelt monarki, parlamentarisk demokrati
+- Hovedstad: Oslo
+- Språk: Norsk (bokmål og nynorsk), samisk (offisielt anerkjent minoritetsspråk)
+- Religion: Protestantisk kristendom (evangelisk-luthersk) er statsreligion, men religionsfrihet
+
+Økonomien er en blandingsøkonomi med en velferdsstat, og Norge rangeres jevnlig som et av verdens beste land å bo i når det gjelder levestandard, helse og demokrati.
+
+Norge ble uavhengig i 1814, men gikk inn i union med Sverige frem til 1905. Norge var nøytralt under begge verdenskrigene, men deltok aktivt i de alliertes kamp mot Nazi-Tyskland under andre verdenskrig. Etter krigen ble Norge medlem av NATO og FN, og har søkt å balansere forholdet til Sovjetunionen/Russland, både gjennom militært samarbeid i NATO og politisk samarbeid i FN. Norge var med på å grunnlegge FN, Europarådet og EFTA, og er i dag medlem av EØS, Schengen-samarbeidet og NATO.
+
+Norge har også et betydelig utviklingssamarbeid med land i sør. Landet er en viktig politisk og økonomisk bidragsyter til FN og internasjonale organisasjoner, og er et av landene som gir størst andel av brutto nasjonalinntekten (BNI) til bistand.
+
+Norge har hatt en stabilt moderat positiv utvikling, og nordmenn har generelt høy levestandard og lav arbeidsledighet sammenlignet med andre land. Landet har de siste årene hatt en netto formue takket være olje- og gass-inntekter og en stor statlig pensjonskasse, Statens pensjonsfond utland (Oljefondet).
+TEST: 6 <think>Brukeren spør: "Hva er Norge geografisk?"
+
+De spør: "Hva er Norge geografisk?"
+
+Dette er et faktaspørsmål om Norges geografi. Jeg bør:
+1. Gi en kort, informativ beskrivelse av Norges form og størrelse
+2. Beliggenhet i forhold til andre land
+3. Korte tallfakta som dekker andre viktige punkter
+
+La meg strukturere svaret med:
+- Generell oversikt over geografi og størrelse
+- Beliggenhet i Skandinavia/Nord-Europa
+- Korte størrelsesfakta
+
+La meg skrive et informativt, informativt og tydelig svar.</think> Norge er et land i Skandinavia. Det ligger i Nord-Europa, mellom Sverige i øst, Finland og Russland i nordøst, og Nordsjøen i sørvest og Norskehavet i nordvest. Norge grenser også mot Nordsjøen i sørvest, Skagerrak i sør og Barentshavet i nord.
+
+**Geografisk utstrekning:**
+- Norge dekker omtrent 385 0000 km²
+- Norge ligger mellom 58° og 71° nordlig breddegrad, og mellom 7° og 31° østlig lengdegrad
+
+**Antall innbyggere:**
+Ca. 5,4 millioner mennesker
+
+Noreg er navnet på nynorsk.
+TEST: 7 <think>Brukeren spør: "Hva er Norge?"
+
+Dette er et spørsmål om Norges identitet og historie, så jeg bør:
+- Gi en tydelig og informativ beskrivelse av Norge som nasjon.
+- Nevne de viktigste kjennetegnene ved Norge (geografi, befolkning, språk, historie, styresett, økonomi, etc.
+- Holde en nøktern, informativ tone.
+
+La meg strukturere svaret mitt tydelig:
+1. Innledning og oversikt
+2. Geografisk plassering og størrelse
+3. Befolkning og sammensetning
+4. Språk
+5. Historie og kulturarv
+6. Styresett og demokrati
+7. Økonomi
+
+La meg skrive klart og informativt.</think> Norge er et konstitusjonelt monarki og en selvstendig nasjon i Nord-Europa. Norge har et areal på 385 197 kvadratkilometer og et folketall på over 5,5 millioner innbyggere pr. 2025.
+
+**Geografisk plassering:**
+Norge ligger på den skandinaviske halvøy, med kystlinje mot Atlanterhavet i vest og Barentshavet og Norskehavet i nord. Landet grenser til Sverige, Finland og Russland, og har kyst mot Nordsjøen i sørvest.
+
+**Størrelse:**
+Norge er rangert som ca. 67. største land i areal, men ca. 116. største i folketall.
+
+**Befolkning:**
+Nordmenn utgjør størstedelen av befolkningen. I tillegg bor ca. 0,7 % samer og et mindre antall kvener, romani (tatere) og romanifolk i Norge. Innvandrerbefolkningen utgjør ca. 15 % av befolkningen i 2025.
+
+**Språk:**
+Norsk er det offisielle språket i Norge, og bokmål og nynorsk er likestilte målformer. Samisk er anerkjent som offisielt språk i Norge og brukes hovedsakelig i de nordligste områdene.
+
+**Historie:**
+Norge ble samlet til ett rike under Harald Hårfagre på slutten av 800-tallet, men ble etter hvert en del av Kalmarunionen i 1397. Landet ble selvstendig i 1814, men kom under svensk styre 1814–1905. Unionen med Sverige ble oppløst ved unionsoppløsningen i 1905.
+
+**Styresett:**
+Norge har et parlamentarisk monarki der Kongen er statsoverhode, mens statsministeren er regjeringssjef. Utøvende makt utøves av regjeringen, som utgår fra Stortinget. Norge praktiserer maktfordelingsprinsippet og har et uavhengig rettsvesen.
+
+**Økonomi:**
+Norge har en blandingsøkonomi med vekt på skattefinansierte velferdsordninger og en betydelig eksportøkonomi, særlig basert på olje- og gassproduksjon. Landet er blant verdens rikeste målt i BNP per innbygger, og har et høyt bruttonasjonalprodukt (BNP) per innbygger.
+TEST: 8 <think>Brukeren spør: "IT-hub ligger i Sluppenvegen 12T."
+
+Dette er en direkte forespørsel om å finne informasjon om "IT-hub ligger i Sluppenvegen 12T.".
+
+Brukeren ber meg om å:
+
+1. Søke opp informasjon om emnet: IT-hub i Sluppenvegen 12T.
+2. Give nyttig informasjon om stedet/adressen.
+
+Jeg bør:
+- Bekrefte at IT-hub ligger i Sluppenvegen 12T.
+- Gi grunnleggende informasjon om hva IT-hub er.
+- Gjøre innholdet tydelig og informativt.
+
+La meg strukturere svaret:
+- Klart og tydelig "IT-hub ligger i Sluppenvegen 12T."
+- Kort og informativ tekst.
+- Lenke til en ekstern ressurs for mer informasjon.
+
+La meg skrive et klart, informativt og hjelpsomt svar.</think> Ja, **IT-hub** ligger i **Sluppenvegen 12T** (Trondheim). IT-hub er et kontorfellesskap og et miljø for startups, innovasjonsaktører og IT-bransjen i Trondheimsregionen, drevet av Trondheim Tech Portal. Du kan lese mer på [IT-hub.no](https://it-hub.no/).
+TEST: 9 <think>Brukeren spør: "Hva er Norge kjent for?"
+
+Dette er et generelt spørsmål om Norge, og jeg bør gi en klar, informativ og kortfattet oppsummering av det Norge er særlig kjent for både nasjonalt og internasjonalt. Jeg bør dekke:
+1. Natur og landskap
+2. Populære turistattraksjoner
+3. Kultur (musikk, litteratur, kunst)
+4. Næring og økonomi
+5. Politisk system/demokrati
+6. Nyttige fakta om Norges identitet og særpreg
+
+La meg tenke på kjente ting ved Norge:
+- Naturskjønnhet og friluftsliv
+- Fisk og sjømat
+- Olje og gass
+- Skisport
+- Musikk (særlig pop og metal)
+- Litteratur (Ibsen, Munch, Undset)
+- Demokratisk styresett og velferdsstat
+
+Jeg bør:
+1. Gi en klar, informativ oppsummering
+2. Holde det kort og oversiktlig
+
+La meg skrive en informativ tekst på en klar og informativ måte.</think> Norge er kjent for:
+- Spektakulær natur med fjorder, fjell, fosser og villmark
+- Høy levestandard, velferdssystem og lite sosial ulikhet
+- *Quiz: Hvilken TV-serie har gjort Norge kjent utover verden? (hint: "Lillehammer") *
+- *Olje og gass – som har gjort Norge til et av verdens rikeste land
+- Fisk og sjømat (særlig laks)
+- Demokratisk styresett
+- Skisport og vinteridrett
+
+Norge er et trygt og fredelig samfunn med stor grad av likestilling og pressefrihet.
+
+
+
+
+
+
+### OUTPUT TEST 2 ###
+
+% for i in {0..9}; do echo -n "TEST: ${i} "; bash llm_benchmark_norsk_it_hjelp.sh http://127.0.0.1/v1/chat/completions norallm/normistral-11b-thinking; done
+TEST: 0 <think>Brukeren skriver: "IT-hub ligger i Sluppenvegen 12T.". Dette er en klar forespørsel om informasjon om "IT-hub Sluppenvegen 12T" (med stor "T"). Brukeren spør: "IT-hub ligger i Sluppenvegen 12T.".
+
+Jeg bør:
+1. Stadfeste at IT-hub finnes på denne adressen.
+2. Gitt at "T" ser ut til å være en skrivefeil, bør jeg korrigere det til "Sluppenvegen 12T" eller "Sluppenvegen 12T i Trondheim".
+3. Eventuelt gi mer informasjon om IT-hub.
+4. Holde en positiv, informativ tone.
+
+La meg tenke på:
+- IT-hub er et teknologimiljø og kontorfellesskap i Trondheim.
+- Adressen er Sluppenvegen 12, 7037 Trondheim.
+- Jeg bør bekrefte dette og eventuelt tilby mer informasjon.
+
+La meg formulere et klart, informativt svar.</think> Ja, IT-hub ligger i **Sluppenvegen 12** (7037 Trondheim). Du finner oss i 5. etasje!
+TEST: 1 <think>Brukeren ber meg strukturere informasjonen om Norge på en tydelig og informativ måte. Jeg bør:
+1. Liste opp viktige fakta og nøkkelopplysninger på en klar og organisert måte.
+2. Presentere informasjon på en informativ måte uten å bli for detaljert.
+3. Strukturere innholdet på en klar og logisk måte.
+
+La meg tenke på hva som er viktig å ha med:
+- Geografisk plassering og utstrekning.
+- Folkeslag og etnisitet.
+- Språk og skriftkultur.
+- Statsform og styresett.
+- Økonomi og sysselsetting.
+- Kultur og samfunn.
+- Naturgeografi.
+
+La meg strukturere informasjonen logisk:
+- Historikk/opprinnelse.
+- Geografi og demografi.
+- Politisk system.
+- Økonomi og næringsliv.
+- Samfunn og kultur.
+
+La meg skrive en tydelig og informativ oversikt.</think> **Norge** er et konstitusjonelt monarki i Nord-Europa og har sin hovedinntektskilde fra produksjon og eksport av [[olje og gass]].
+
+=== Fakta om Norge ===
+**Geografisk plassering:** Norge ligger på den skandinaviske halvøy i Nord-Europa, med kystlinje mot Atlanterhavet og grenser til Sverige, Finland og Russland. Norge har også en maritim grense til Danmark i sør.
+
+**Folkemengde:** Om lag 5,5 millioner mennesker (2024).
+
+**Areal:** 385 207 kvadratkilometer (landareal).
+
+**Naturgeografi:** Fastlandet består i hovedsak av fjell, bakker og lave slettelandskap. Kysten strekker seg over 100 915 km, med dype fjorder og en lang kystlinje med mange øyer og skjær.
+
+**Klima:** Mildt og fuktig klima, med kalde vintre og kjølig sommer, periodevis mye nedbør.
+
+=== Staten Norge ===
+
+* Norge ble uavhengig i 1814 og er et konstitusjonelt monarki med parlamentarisk demokrati.
+* Statsoverhode: Kong Harald V (siden 1991).
+* Regjeringsleder: Statsminister Jonas Gahr Støre (fra 2021).
+* Norge har fire forvaltningsnivåer: Stat, regioner, fylkeskommuner og kommuner.
+
+=== Demografi ===
+
+Om lag 79,4&nbsp;% av befolkningen bor i urbane områder, primært i større byer som [[Oslo]] (1,04 mill.), [[Bergen]], [[Trondheim]], [[Stavanger/Sandnes]] og [[Drammen]].
+
+70,4&nbsp;% av befolkningen er norsk statsborger, mens 29,6&nbsp;% har innvandrerbakgrunn (2024).
+
+Hvite nordmenn utgjør ca. 76&nbsp;% av befolkningen med samisk og kvensk/finsk minoritet i nord, mens rundt 3,5&nbsp;% er innvandrere.
+
+=== Økonomi og næringsliv ===
+
+**Hovedinntekt:** Olje- og gassindustrien, sjømat, kraftproduksjon, metallurgi og skipsfart.
+
+**Eksport:** Hovedsakelig olje, gass, sjømat og metaller.
+
+**Import:** Maskiner, transportmidler, råolje og jordbruksprodukter.
+
+Arbeidsledighet på ca. 3,7&nbsp;% (2023).
+
+=== Samfunn og kultur ==
+
+- Likestilling og sosial trygghet er høyt rangert internasjonalt.
+- Høye levekostnader, men også høy levestandard.
+- Høyt antall frivillige organisasjoner og dugnadsånd.
+- Allemannsretten og tilgang til naturområder for alle.
+
+=== Geografiske ytterpunkter ===
+- Nordligste punkt: [[Nordkapp]], 71°10′21′′N
+- Sørligste punkt: [[Lindesnes]], 57°58′15′′N
+- Vestligste punkt: [[Vardetangen]], 4°30′10,8′′Ø
+- Østligste punkt: [[Grense Jakobselv]], 30°06′ øst for Greenwich
+
+Alt dette gjør Norge til et langstrakt, vakkert og variert land med en spesiell geografi og kultur.
+TEST: 2 <think>Brukeren spør: "Hva er Norge?" Dette er et åpent spørsmål om et velkjent tema. Jeg bør:
+1. Gi en klar, informativ og objektiv fremstilling av Norge som land og nasjon.
+2. Dekke det grunnleggende som:
+   - Geografisk beliggenhet og utstrekning.
+   - Statsform og styresett.
+   - Befolkning, demografi, språk og kultur.
+   - Økonomi, næringsliv og velferd.
+   - Noen nøkkeltall og særtrekk.
+
+La meg strukturere svaret slik:
+- Fakta om størrelse, grenser og beliggenhet.
+- Statsform og styresett.
+- Befolkning og demografi.
+- Næringsliv/økonomi.
+- Språk og kultur.
+- Natur og geografi.
+
+La meg formulere et informativt og klart svar.</think> Norge er et konstitusjonelt monarki i Nord-Europa. Landet har en samlet areal på 385 207 kvadratkilometer, og grenser i øst til Sverige, Finland og Russland, i nordøst til Barentshavet og i nordvest til Norskehavet. Norge har kystlinje på 100 915 kilometer langs Barentshavet, Norskehavet og Atlanterhavet. Landet har også kystlinje mot Skagerrak i sør, og grenser i sør til Sverige.
+
+**Innbyggertall: ca. 5,5 millioner (2024)**
+**Hovedstad:** Oslo
+
+**Styreform:** Konstitusjonelt monarki med parlamentarisk system, hvor statsministeren er regjeringssjef og Kongen er statssjef.
+
+**Geografi:** Norge har en lang kystlinje, og er omgitt av høye fjell som stuper bratt ned i fjorder og daler. Landet har også en vidstrakt skjærgård, og mellom de høye fjellene ligger fruktbare daler og brede, lavtliggende sletter. Norges høyeste fjell er Galdhøpiggen (2 469 m).
+
+**Naturressurser:** Norge har rik tilgang på naturressurser som olje, gass, mineraler, tømmer, sjømat og ferskvann. Landet har en av verdens største eksportnæringer innenfor fiskeri og skipsfart.
+
+Det norske samfunnet er kjent for å være egalitært samfunn med omfattende velferdsstat og stor grad av likestilling mellom kjønnene. Befolkningen er konsentrert hovedsakelig rundt Oslo-området, Bergen, Stavanger/Sandnes og Trondheim, men bosetningen er spredt. Landet har to offisielle språk: bokmål og nynorsk, samt samisk (i enkelte områder). De fleste nordmenn snakker norsk, men det finnes minoritetsspråk som urdu, somalisk og polsk, og det innvandres stadig nye språk.
+
+Norge har vært en uavhengig stat siden 1814, og ble i 1905 helt uavhengig av Sverige. Norge har vært medlem av NATO siden 1949 og EØS siden 1994. Landet ble medlem av FN i 1945 og er en viktig bidragsyter til internasjonalt samarbeid og fredsbevarende styrker.
+TEST: 3 <think>Brukeren spør: "Jeg må skrive en tekst om Norge som er informativ og uten å være for lang, og den må dekke både historie, geografi, politikk og økonomi."
+
+Dette er en oppgave som krever en oversiktlig, faktabasert beskrivelse av Norge med en balansert tilnærming. Jeg bør:
+1. Gi en kort og informativ oversikt over Norges historie og utvikling
+2. Gjøre rede for Norges geografi og landskap
+3. Beskrive det politiske systemet
+4. Presentere økonomi og næringsliv på en oversiktlig måte
+
+La meg strukturere teksten slik:
+- Kort innledning om Norges bakgrunn og historie
+- Geografisk oversikt (landskap, kystlinje, geografi)
+- Politisk system og styresett
+- Økonomi og næringsliv
+
+Jeg bør holde teksten kort og informativ, men samtidig ha med de viktigste elementene som brukeren ber om.</think># Norge
+
+**Norge** er et konstitusjonelt monarki i Nord-Europa, og et av de skandinaviske landene. Landet grenser til Sverige, Finland og Russland (i nord), og har kystlinje mot Atlanterhavet i vest og Barentshavet i nord.
+
+## Geografi og landskap
+* Norges areal er 385 0000 km² (rangert som nummer 67 i verden)
+* Det er langstrakt og har en sterkt innskåret kystlinje
+* Høyeste punkt: Galdhøpiggen (2469 moh.)
+* Landskapet kan deles i lavtland, åser/heier, fjell og fjorder
+
+## Historie
+Norge ble samlet til ett rike under vikingtiden på 800-tallet, og var senere en selvstendig stat frem til 1397, da landet inngikk i Kalmarunionen. Etter å ha vært under dansk styre fram til 1814, fikk Norge egen grunnlov og ble en selvstendig stat med Sverige i union (1814–1905). Landet fikk full selvstendighet i 1905.
+
+### Andre verdenskrig
+Under andre verdenskrig var Norge okkupert av Tyskland, men motstandsbevegelsen stod sterkt, og de allierte bidrog til frigjøringen i 1945.
+
+## Politikk
+* Norge er et parlamentarisk monarki der monarken (kongen) er statens formelle overhode, men er uten reell politisk makt
+* Regjeringen utgår fra stortingsflertallet og ledes av statsministeren
+* Norge har et flerpartisystem med stortingsvalg hvert fjerde år
+
+### Internasjonalt samarbeid
+* Medlem av FN, NATO, EØS-avtalen, Schengen-samarbeidet, EFTA og Nordisk råd
+* Signerte Kyoto-protokollen og er medlem av Organisasjonen for økonomisk samarbeid og utvikling (OECD)
+
+## Økonomi og næringsliv
+* Petroleum er Norges viktigste eksportvare, men Norge har også en betydelig eksport av sjømat, metaller og maskiner
+* Primærnæringer (landbruk og fiskeri) utgjør 2,4 % av BNP
+* Sekundærnæringer (industri) utgjør 18,1 %
+* Tertiærnæringer (tjenesteyting) utgjør 79,5 % av BNP
+
+Folketallet var 5,48 millioner ved utgangen av 2024, med en fødselsrate på 1,47 barn per kvinne. De største byene er Oslo, Bergen, Trondheim, Stavanger og Kristiansand. Norsk språk er nynorsk og bokmål, og samisk er et offisielt minoritetsspråk. 
+
+Norge ligger langt mot nord, og klimaet er preget av Golfstrømmen med varme vintre og relativt kjølige somre, selv om variasjonene er store mellom landsdelene. Landskapet er variert med fjell og fjorder, og skog dekker omtrent 38 % av landarealet. 
+
+---
+
+**Kilder:** Statistisk sentralbyrå, Store norske leksikon, regjeringen.no, Stortinget, Norgeshistorie.no, snl.no, statistisk sentralbyrå (SSB) og nb.no.
+TEST: 4 <think>Brukeren spør: "Hva er Norges økonomiske soner?" Dette er et faktaspørsmål om Norges maritime grenser. Jeg bør gi en klar, informativ og tydelig oversikt over Norges økonomiske soner.
+
+La meg tenke:
+1. Norges økonomiske soner (også kalt fiskerisoner) er sjøområder der Norge utøver statlige rettigheter og forvaltning
+2. Norges økonomiske sone (fiskevernsone ved Svalbard)
+
+Jeg bør:
+- Gi en enkel, klar forklaring hva "økonomiske soner" er
+- Beskrive størrelsen på Norges økonomiske soner
+- Kort om rett til oljeutvinning
+- Referanse til offisielle kilder
+
+La meg strukturere svaret på en klar og informativ måte.</think> Norge har økonomiske soner som er områder i Barentshavet, Norskehavet, Nordsjøen og Polhavet der Norge utøver kontroll over naturressursene:
+
+**Norges økonomiske sone:** 200 nautiske mil ut fra kysten, inkludert fiskerivernsonen rundt Svalbard.
+**Svalbards fiskerisone:** 200 nautiske mil rundt Svalbard.
+**Jan Mayen-sonen:** 200 nautiske mil rundt Jan Mayen.
+
+Disse sonene gir Norge særlige rettigheter til ressursene i området, særlig til fiske og utvinning av olje og gass. Grensene er fastsatt gjennom internasjonale avtaler.
+TEST: 5 <think>Brukeren spør: "Hva er Norge kjent for?"
+
+Dette er et bredt spørsmål uten noen klar avgrensning, så jeg bør:
+1. Gi et kort og informativt svar om hva Norge er kjent for internasjonalt.
+2. Nevne noen generelle ting Norge er kjent for (natur, politikk, økonomi, kultur, idrett, osv.).
+3. Være informativ og ryddig.
+
+Jeg bør nevne:
+- Olje- og gassindustrien
+- Naturen og fjordene
+- Fredsarbeid og menneskerettigheter
+- Demokrati og velferdssamfunn
+- Idrettsutøvere (spesielt innen vintersport)
+- Noen kulturuttrykk internasjonalt
+- Generell positiv omtale
+
+La meg strukturere svaret tydelig med tydelige punkter og relevant informasjon.</think> Det som gjør Norge kjent internasjonalt er flere ting:
+
+**Oljenæringen** – Norge har vært blant verdens største oljeeksportører.
+
+**Naturen** – Spesielt de spektakulære fjordene, fjellene og nordlyset.
+
+**Fredsarbeid** – Norge har en profilert rolle i internasjonalt freds- og menneskerettighetsarbeid.
+
+**Demokrati og velferd** – Det norske velferdssamfunnet og den sosiale modellen.
+
+**Idrett** – Norske utøvere har markert seg internasjonalt, særlig i [[vintersport]].
+
+**Musikk** – Noen norske artister har oppnådd internasjonal suksess, spesielt innenfor [[populærmusikk]] og metal.
+
+Norge er kjent for å ha høy levestandard, gode velferdsordninger og et demokratisk styresett.
+TEST: 6 <think>Brukeren spør: "IT-huben ligger i Sluppenvegen 12T."
+
+Dette er en forespørsel om informasjon om IT-huben som ligger i Sluppenvegen 12T.
+
+IT-huben er et innovasjonssenter i Trondheim som huser mange teknologibedrifter og startups. Jeg bør:
+1. Bekrefte at IT-huben ligger i Sluppenvegen 12T.
+2. Gi grunnleggende informasjon om hva IT-huben er.
+3. Opplyse om relevante tjenester de tilbyr.
+4. Ha en kort, informativ, klar og informativ tekst.
+
+La meg strukturere svaret slik at det gir nyttig, praktisk informasjon om IT-huben.
+
+La meg skrive et klart, informativt svar med tydelig bekreftelse på hvor IT-huben ligger.</think> Ja, **IT-huben** ligger i Sluppenvegen 12T, 7037 Trondheim. IT-huben er et innovasjonssenter som samler teknologibedrifter og startups, og tilbyr tjenester som:
+
+- **Kontorplass** i et profesjonelt miljø
+- **Events** og kompetansebygging
+- **Nettverksbygging** mellom bedrifter
+- **Inkubatortjenester** for startups
+
+Ta gjerne kontakt på post@it-huben.no eller direkte via nettsiden dersom du vil vite mer eller ønsker omvisning!
+TEST: 7 <think>Brukeren spør: "Hva er Norges befolkningstall?"
+
+Dette er et faktaspørsmål om demografiske forhold i Norge. Jeg bør:
+1. Gi et tydelig, faktabasert svar på Norges befolkningstall pr. 2023
+2. Presentere informasjonen på en klar og informativ måte
+
+Ifølge de siste tilgjengelige data fra [[Statistisk sentralbyrå]] (SSB) var Norges befolkning ved utgangen av 2023 på omtrent 5,5 millioner mennesker.
+
+La meg strukturere svaret tydelig med:
+- Klar overskrift: "Norges befolkningstall"
+- Et tydelig tall: "ca. 5,5 millioner"
+- Kildehenvisning
+
+La meg skrive et informativt og informativt svar som er lett å forstå.</think> Det bor omtrent **5 488 988** mennesker i Norge pr. 2023, ifølge Statistisk sentralbyrå.
+TEST: 8 <think>Brukeren ønsker å innhente informasjon om Norge, dette er et faktaspørsmål om geografi, historie, befolkning, økonomi, natur osv. Jeg bør:
+1. Levere en oversiktlig, informativ og balansert presentasjon av Norge
+2. Dekke de viktigste områdene som forespurt:
+   - Geografisk beliggenhet og størrelse
+   - Befolkning og demografi
+   - Historie (kort)
+   - Statsform og politisk system
+   - Økonomi
+   - Natur & geografi
+   - Kultur og samfunn
+
+Jeg bør:
+- Presentere Norge i klare punkter med tydelige tall og fakta
+- Holde det kort og informativt
+- Referere til pålitelige kilder
+
+La meg strukturere innholdet slik:
+- Beliggenhet og størrelse
+- Befolkning og demografi
+- Statsform og politisk system
+- Økonomi
+- Natur og landskap
+- Kultur og samfunn
+
+La meg skrive en klar og informativ tekst som gir den forespurte informasjonen om Norge.</think> Denne artikkelen gir en kortfattet oversikt over Norge.
+
+---
+
+## Norge
+**Geografisk beliggenhet og størrelse:**
+Norge ligger i Skandinavia, på vestkysten av den skandinaviske halvøy, og grenser til Sverige, Finland og Russland (i nord). Norge dekker ca. 385 000 km² landareal og har en kystlinje på ca. 25 000 km.
+
+**Befolkning og demografi:**
+Per 2024 hadde Norge ca. 5,4 millioner innbyggere, hovedsakelig konsentrert om Oslo-området og andre større byer og tettsteder. Befolkningen er forholdsvist jevnt spredt utover landet, men med en klar konsentrasjon på Østlandet.
+
+**Styreform og politisk system:**
+Norge er et parlamentarisk demokrati innenfor et konstitusjonelt monarki med Stortinget som lovgivende makt, regjeringen som utøvende makt og monarken (kongen) som et konstitusjonelt statsoverhode. Norge er medlem av NATO, EØS og Schengen-samarbeidet.
+
+**Økonomi:**
+Norge har en åpen, eksportorientert økonomi. Viktigste eksportvarer er olje og gass, sjømat og metaller. Statsinntektene fra olje- og gassproduksjon brukes til å finansiere omfattende velferdsordninger.
+
+**Natur og landskap:**
+Norge har en variert natur med dype fjorder, høye fjell, isbreer og en lang kystlinje med mange øyer og skjærgårder. Landet ligger i den tempererte klimasonen og har fire klart definerte årstider.
+
+**Kultur og samfunn:**
+Det norske samfunnet er preget av høy velferd, likestilling, lav sosial ulikhet og høy tillit mellom mennesker. Norge deltar aktivt i internasjonalt samarbeid og har en fredsskapende rolle i flere konflikter. Norsk språk er hovedsakelig bokmål og nynorsk, og landet har to likestilte målformer. Kristendommen er største religion, men med betydelig sekulært preg.
+TEST: 9 <think>Brukeren spør: "Hva er Norges areal?"
+
+Dette er et faktaspørsmål om Norges geografi, areal og størrelse. Jeg bør:
+1. Gi et klart, tydelig og informativt svar på hva Norges areal er.
+2. Være kort og informert.
+3. Referere til pålitelige kilder.
+4. Holde en nøytral tone.
+
+La meg sjekke pålitelige kilder:
+- Wikipedia: "Norges areal" har tall oppgitt.
+- Statistisk sentralbyrå: Har detaljerte tall om Norge.
+- Store Norske Leksikon: Har inngående informasjon.
+
+Jeg bør:
+- Oppgi arealet i kvadratkilometer.
+- Presentere tallet klart og tydelig.
+- Legge inn en kildehenvisning.
+
+La meg formulere et klart, informert svar.</think> Norges areal er ca. {{formatnum:385207}} km² – inkludert Svalbard og Jan Mayen. Målt etter FN-definisjonen.
